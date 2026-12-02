@@ -1,6 +1,7 @@
 @extends('app')
 
 @section('title', __('about.page_title'))
+@section('meta_description', 'Tentang PT Dwi Damar Tirta: perusahaan pengumpulan dan pengangkutan limbah B3 dan non-B3 di Batam sejak 2009, melayani industri manufaktur, galangan kapal, dan oil & gas.')
 
 @section('content')
     <section class="py-5 py-lg-6">

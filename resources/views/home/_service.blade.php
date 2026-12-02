@@ -19,6 +19,7 @@
                     <p class="service-text">
                         {{ __('home.card1Description') }}
                     </p>
+                    <a href="{{ url('/transporter-pengumpul-limbah-b3-batam') }}" class="small fw-semibold d-inline-block mt-2">Transporter limbah B3 →</a>
                 </div>
             </div>
 
@@ -32,6 +33,7 @@
                     <p class="service-text">
                         {{ __('home.card2Description') }}
                     </p>
+                    <a href="{{ url('/pengelolaan-limbah-b3-batam') }}" class="small fw-semibold d-inline-block mt-2">Pengelolaan limbah B3 Batam →</a>
                 </div>
             </div>
 
@@ -46,6 +48,7 @@
                     <p class="service-text">
                         {{ __('home.card3Description') }}
                     </p>
+                    <a href="{{ url('/pembersihan-tangki-kapal-tank-cleaning') }}" class="small fw-semibold d-inline-block mt-2">Tank cleaning kapal →</a>
                 </div>
             </div>
 

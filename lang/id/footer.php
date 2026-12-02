@@ -23,4 +23,5 @@ return [
     'whatsapp' => 'WhatsApp',
 
     'copyright' => 'All rights reserved.',
+    'svc_title' => 'Layanan Unggulan',
 ];

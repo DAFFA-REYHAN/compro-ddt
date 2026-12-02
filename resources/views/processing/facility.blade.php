@@ -1,6 +1,7 @@
 @extends('app')
 
 @section('title', 'Fasilitas & Armada - PT Dwi Damar Tirta')
+@section('meta_description', 'Fasilitas PT Dwi Damar Tirta: 4 gudang penyimpanan limbah B3 di KPLI Kabil Batam (±4.300 m²), truk tangki 24 ton, wing box, crane, forklift, dan excavator.')
 
 @section('content')
     <section class="py-6 bg-white">

@@ -5,6 +5,10 @@
 
     RewriteEngine On
 
+    # Satukan domain ke https://www (versi yang terdaftar di Google Search Console)
+    RewriteCond %{HTTP_HOST} ^dwidamartirta\.co\.id$ [NC]
+    RewriteRule ^ https://www.dwidamartirta.co.id%{REQUEST_URI} [L,R=301]
+
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]

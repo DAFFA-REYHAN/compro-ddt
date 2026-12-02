@@ -18,7 +18,8 @@ return [
     'partnership'=>'Partnerships',
     'insurence'=>'Insurance',
     'achievment'=> 'Achievements',
-
-
-    
+    'svc_management' => 'Hazardous Waste Management',
+    'svc_transporter' => 'Hazardous Waste Transporter',
+    'svc_tank' => 'Ship Tank Cleaning',
+    'faq' => 'FAQ',
 ];

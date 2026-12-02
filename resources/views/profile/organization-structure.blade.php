@@ -1,6 +1,7 @@
 @extends('app')
 
 @section('title', __('organization-structure.page_title'))
+@section('meta_description', 'Struktur organisasi PT Dwi Damar Tirta, perusahaan pengelola limbah B3 di Batam.')
 
 @section('content')
     {{-- Header sederhana --}}

@@ -25,8 +25,8 @@
 
     <meta name="description"
         content="@yield('meta_description', 'PT Dwi Damar Tirta melayani pengangkutan, pengumpulan, penyimpanan, dan pengiriman limbah B3 di Batam secara legal dan sesuai regulasi.')">
-    {{-- Canonical URL --}}
-    <link rel="canonical" href="@yield('canonical', url()->current())" />
+    {{-- Canonical (selalu https://www), Open Graph, JSON-LD LocalBusiness --}}
+    @include('partials.seo-head')
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="{{ asset('/assets/template/img/logo/logo dwi damar tirta.png') }}" />

@@ -8,7 +8,12 @@ use Illuminate\Support\Facades\Route;
 
 Route::middleware('page-cache')->group(function () {
     Route::get('/', [PageController::class, 'home'])->name('home');
-    // Route::get('/pengelolaan-limbah-b3-batam', [PageController::class, 'home'])->name('pengelolaan-limbah-b3-batam');
+
+    // HALAMAN LAYANAN (SEO)
+    Route::view('/pengelolaan-limbah-b3-batam', 'layanan.pengelolaan-limbah-b3')->name('layanan.pengelolaan');
+    Route::view('/transporter-pengumpul-limbah-b3-batam', 'layanan.transporter-pengumpul')->name('layanan.transporter');
+    Route::view('/pembersihan-tangki-kapal-tank-cleaning', 'layanan.tank-cleaning')->name('layanan.tank-cleaning');
+    Route::view('/faq-limbah-b3', 'layanan.faq')->name('layanan.faq');
 
     Route::get('/kontak-kami', function () {
         return view('contact_us.contact');

@@ -1,6 +1,7 @@
 @extends('app')
 
 @section('title', 'Pengelolaan Limbah B3 Profesional di Batam | PT Dwi Damar Tirta')
+@section('meta_description', 'PT Dwi Damar Tirta (DDT): pengumpul dan transporter limbah B3 berizin KLHK di Batam sejak 2009. Penjemputan oli bekas, sludge, spent garnet, scrap, serta tank cleaning kapal.')
 
 @section('content')
     @include('home._hero')

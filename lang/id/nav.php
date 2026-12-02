@@ -18,4 +18,8 @@ return [
     'partnership' => 'Kerja Sama',
     'insurence' => 'Asuransi',
     'achievment' => 'Prestasi',
+    'svc_management' => 'Pengelolaan Limbah B3',
+    'svc_transporter' => 'Transporter Limbah B3',
+    'svc_tank' => 'Tank Cleaning Kapal',
+    'faq' => 'Tanya Jawab (FAQ)',
 ];

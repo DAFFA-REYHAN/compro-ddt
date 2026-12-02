@@ -1,5 +1,6 @@
 @extends('app')
-@section('title', 'Dokumen')
+@section('title', 'Izin & Dokumen Legal Limbah B3 - PT Dwi Damar Tirta')
+@section('meta_description', 'Dokumen legal PT Dwi Damar Tirta: izin lingkungan, persetujuan teknis dan SLO pengumpulan limbah B3 dari KLHK dan Pemprov Kepri, asuransi pencemaran, dan kerja sama pengolah berizin.')
 
 @section('content')
     <section class="container py-5 py-md-6">

@@ -1,0 +1,60 @@
+/* Halaman layanan SEO: pengelolaan, transporter, tank cleaning, FAQ */
+.lyn-hero {
+    padding: 2.5rem 0 3rem;
+    background: linear-gradient(180deg, rgba(var(--bs-primary-rgb), .07), transparent);
+}
+.lyn-breadcrumb .breadcrumb { font-size: .85rem; margin-bottom: 1rem; }
+.lyn-hero h1 { font-size: clamp(1.7rem, 3.2vw, 2.6rem); font-weight: 800; line-height: 1.2; }
+.lyn-hero .lead { font-size: 1.05rem; }
+.lyn-hero img { border-radius: 1rem; box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.08); width: 100%; height: auto; object-fit: cover; }
+.lyn-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 1.5rem; padding: 0; list-style: none; }
+.lyn-chips li {
+    display: inline-flex; align-items: center; gap: .35rem;
+    font-size: .82rem; padding: .35rem .7rem; border-radius: 999px;
+    background: #fff; border: 1px solid rgba(0,0,0,.08);
+}
+.lyn-chips i { color: var(--bs-success); }
+
+.lyn-section { padding: 3rem 0; }
+.lyn-section h2 { font-weight: 800; font-size: clamp(1.35rem, 2.3vw, 1.8rem); margin-bottom: 1rem; }
+.lyn-section p, .lyn-section li { line-height: 1.75; }
+.lyn-alt { background: rgba(var(--bs-primary-rgb), .04); }
+
+.lyn-steps { counter-reset: step; list-style: none; padding: 0; margin: 0; }
+.lyn-steps li { position: relative; padding: 0 0 1.25rem 3.25rem; }
+.lyn-steps li::before {
+    counter-increment: step; content: counter(step);
+    position: absolute; left: 0; top: 0; width: 2.25rem; height: 2.25rem; border-radius: 50%;
+    display: grid; place-items: center; font-weight: 700; color: #fff; background: var(--bs-primary);
+}
+.lyn-steps strong { display: block; }
+
+.lyn-check { list-style: none; padding: 0; }
+.lyn-check li { position: relative; padding-left: 1.6rem; margin-bottom: .4rem; }
+.lyn-check li::before { content: "✓"; position: absolute; left: 0; color: var(--bs-success); font-weight: 700; }
+.lyn-cols-2 { columns: 2; column-gap: 2rem; }
+@media (max-width: 575.98px) { .lyn-cols-2 { columns: 1; } }
+
+.lyn-card { border: 1px solid rgba(0,0,0,.07); border-radius: .9rem; padding: 1.25rem; height: 100%; background: #fff; }
+.lyn-card i { font-size: 1.6rem; color: var(--bs-primary); }
+.lyn-card h3 { font-size: 1rem; font-weight: 700; margin: .5rem 0 .35rem; }
+.lyn-card p { font-size: .92rem; margin: 0; color: var(--bs-secondary-color); }
+
+.lyn-note { border-left: 4px solid var(--bs-warning); background: rgba(var(--bs-warning-rgb), .08); padding: 1rem 1.25rem; border-radius: .5rem; }
+
+.lyn-faq .accordion-button { font-weight: 600; }
+.lyn-faq .accordion-body { line-height: 1.75; }
+
+.lyn-cta { padding: 1rem 0 3rem; }
+.lyn-cta-box {
+    display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: space-between;
+    padding: 2rem; border-radius: 1rem;
+    background: linear-gradient(135deg, var(--bs-primary), #1d3f8a);
+}
+.lyn-cta-box .text-white-75 { color: rgba(255,255,255,.85); max-width: 640px; }
+.lyn-cta-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+.lyn-related { transition: transform .15s ease, box-shadow .15s ease; }
+.lyn-related:hover { transform: translateY(-2px); box-shadow: 0 .5rem 1.25rem rgba(0,0,0,.08); }
+
+.lyn-table th { white-space: nowrap; }

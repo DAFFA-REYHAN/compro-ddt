@@ -1,4 +1,5 @@
 User-agent: *
-Disallow:
+Disallow: /set-locale/
+Disallow: /set-locales/
 
-Sitemap: https://dwidamartirta.co.id/sitemap.xml
+Sitemap: https://www.dwidamartirta.co.id/sitemap.xml

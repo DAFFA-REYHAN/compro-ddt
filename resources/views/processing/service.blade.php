@@ -1,6 +1,7 @@
 @extends('app')
 
 @section('title', __('service.page_title'))
+@section('meta_description', 'Layanan PT Dwi Damar Tirta di Batam: pengangkutan dan pengumpulan limbah B3, pembersihan tangki kapal (tank cleaning), serta konsultasi lingkungan dan program CSR.')
 
 @section('content')
     <section class="section-padding" id="services">
@@ -87,7 +88,9 @@
                     <p>{{ __('service.modal1.p2') }}</p>
                     <p>{{ __('service.modal1.p3') }}</p>
                 </div>
-                <div class="modal-footer"></div>
+                <div class="modal-footer">
+                    <a href="{{ url('/transporter-pengumpul-limbah-b3-batam') }}" class="btn btn-primary">Baca selengkapnya</a>
+                </div>
             </div>
         </div>
     </div>
@@ -106,7 +109,9 @@
                     <p>{{ __('service.modal2.p2') }}</p>
                     <p>{{ __('service.modal2.p3') }}</p>
                 </div>
-                <div class="modal-footer"></div>
+                <div class="modal-footer">
+                    <a href="{{ url('/pengelolaan-limbah-b3-batam') }}" class="btn btn-primary">Baca selengkapnya</a>
+                </div>
             </div>
         </div>
     </div>
@@ -125,7 +130,9 @@
                     <p>{{ __('service.modal3.p2') }}</p>
                     <p>{{ __('service.modal3.p3') }}</p>
                 </div>
-                <div class="modal-footer"></div>
+                <div class="modal-footer">
+                    <a href="{{ url('/pembersihan-tangki-kapal-tank-cleaning') }}" class="btn btn-primary">Baca selengkapnya</a>
+                </div>
             </div>
         </div>
     </div>

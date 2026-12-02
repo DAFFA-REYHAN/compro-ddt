@@ -23,11 +23,11 @@
 
                     {{-- ISO logos --}}
                     <div class="d-flex align-items-center flex-wrap gap-3 mt-2">
-                        <img src="{{ asset('assets/template/img/iso/ISO-140011000.webp') }}" alt="ISO 45001"
+                        <img src="{{ asset('assets/template/img/iso/ISO-140011000.webp') }}" alt="Sertifikat ISO 14001 PT Dwi Damar Tirta"
                             class="img-fluid" style="height: 80px;" loading="lazy">
-                        <img src="{{ asset('assets/template/img/iso/ISO-9001.webp') }}" alt="ISO 9001" class="img-fluid"
+                        <img src="{{ asset('assets/template/img/iso/ISO-9001.webp') }}" alt="Sertifikat ISO 9001 PT Dwi Damar Tirta" class="img-fluid"
                             style="height: 80px;" loading="lazy">
-                        <img src="{{ asset('assets/template/img/iso/ISO-45001.webp') }}" alt="ISO 14001"
+                        <img src="{{ asset('assets/template/img/iso/ISO-45001.webp') }}" alt="Sertifikat ISO 45001 PT Dwi Damar Tirta"
                             class="img-fluid" style="height: 80px;" loading="lazy">
                     </div>
                 </div>
@@ -72,6 +72,14 @@
                         <li class="mb-2">
                             <a href="{{ url('/kontak-kami') }}" class="footer-link">{{ __('footer.nav_contact') }}</a>
                         </li>
+                    </ul>
+
+                    <h6 class="footer-title mt-4 mb-3 text-white">{{ __('footer.svc_title') }}</h6>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="{{ url('/pengelolaan-limbah-b3-batam') }}" class="footer-link">{{ __('nav.svc_management') }} Batam</a></li>
+                        <li class="mb-2"><a href="{{ url('/transporter-pengumpul-limbah-b3-batam') }}" class="footer-link">{{ __('nav.svc_transporter') }}</a></li>
+                        <li class="mb-2"><a href="{{ url('/pembersihan-tangki-kapal-tank-cleaning') }}" class="footer-link">{{ __('nav.svc_tank') }}</a></li>
+                        <li class="mb-2"><a href="{{ url('/faq-limbah-b3') }}" class="footer-link">{{ __('nav.faq') }}</a></li>
                     </ul>
                 </div>
 

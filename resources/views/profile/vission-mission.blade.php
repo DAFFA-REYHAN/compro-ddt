@@ -1,6 +1,7 @@
 @extends('app')
 
 @section('title', __('vission-mission.page_title'))
+@section('meta_description', 'Visi dan misi PT Dwi Damar Tirta sebagai mitra pengelolaan limbah B3 yang aman, legal, dan berkelanjutan bagi industri di Batam.')
 
 @section('content')
     {{-- VISI & MISI --}}

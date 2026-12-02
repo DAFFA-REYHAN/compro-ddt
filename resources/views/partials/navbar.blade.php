@@ -47,7 +47,7 @@
                 {{-- Pengolahan (Dropdown) --}}
                 <li class="nav-link-item has-dropdown">
                     <a href="{{ url('/layanan-kami') }}"
-                        class="nav-link-custom {{ Request::is('layanan-kami')||Request::is('fasilitas') ? 'active' : '' }}">
+                        class="nav-link-custom {{ Request::is('layanan-kami')||Request::is('fasilitas')||Request::is('pengelolaan-limbah-b3-batam')||Request::is('transporter-pengumpul-limbah-b3-batam')||Request::is('pembersihan-tangki-kapal-tank-cleaning')||Request::is('faq-limbah-b3') ? 'active' : '' }}">
                         <i class="iconbase ti tabler-recycle" ></i>
                         {{ __('nav.service') }}
                         <i class="iconbase ti tabler-chevron-down" style="font-size:0.85rem;" ></i>
@@ -57,9 +57,25 @@
                             <i class="iconbase ti tabler-settings-cog text-primary" ></i>
                             {{ __('nav.service') }}
                         </a>
+                        <a href="{{ url('/pengelolaan-limbah-b3-batam') }}" class="dropdown-item-custom">
+                            <i class="iconbase ti tabler-recycle text-success" ></i>
+                            {{ __('nav.svc_management') }}
+                        </a>
+                        <a href="{{ url('/transporter-pengumpul-limbah-b3-batam') }}" class="dropdown-item-custom">
+                            <i class="iconbase ti tabler-truck text-info" ></i>
+                            {{ __('nav.svc_transporter') }}
+                        </a>
+                        <a href="{{ url('/pembersihan-tangki-kapal-tank-cleaning') }}" class="dropdown-item-custom">
+                            <i class="iconbase ti tabler-droplet text-warning" ></i>
+                            {{ __('nav.svc_tank') }}
+                        </a>
                         <a href="{{ url('/fasilitas') }}" class="dropdown-item-custom">
                             <i class="iconbase ti tabler-building-factory-2 text-success" ></i>
                             {{ __('nav.facility') }}
+                        </a>
+                        <a href="{{ url('/faq-limbah-b3') }}" class="dropdown-item-custom">
+                            <i class="iconbase ti tabler-help-circle text-primary" ></i>
+                            {{ __('nav.faq') }}
                         </a>
                     </div>
                 </li>
@@ -225,11 +241,15 @@
                             {{ __('nav.service') }}
                         </a>
                     </li>
+                    <li><a href="{{ url('/pengelolaan-limbah-b3-batam') }}">{{ __('nav.svc_management') }}</a></li>
+                    <li><a href="{{ url('/transporter-pengumpul-limbah-b3-batam') }}">{{ __('nav.svc_transporter') }}</a></li>
+                    <li><a href="{{ url('/pembersihan-tangki-kapal-tank-cleaning') }}">{{ __('nav.svc_tank') }}</a></li>
                     <li>
                         <a href="{{ url('/fasilitas') }}">
                             {{ __('nav.facility') }}
                         </a>
                     </li>
+                    <li><a href="{{ url('/faq-limbah-b3') }}">{{ __('nav.faq') }}</a></li>
                 </ul>
             </li>
 
