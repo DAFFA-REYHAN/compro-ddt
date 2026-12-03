@@ -20,14 +20,8 @@ enum StatusPengajuan: string implements HasLabel, HasColor, HasIcon
 
     public function getLabel(): string
     {
-        return match ($this) {
-            self::Baru        => 'Baru',
-            self::Dihubungi   => 'Sudah dihubungi',
-            self::Penawaran   => 'Penawaran dikirim',
-            self::Dijadwalkan => 'Penjemputan dijadwalkan',
-            self::Selesai     => 'Selesai',
-            self::Dibatalkan  => 'Dibatalkan',
-        };
+        // Teks di lang/{id,en}/admin.php → status
+        return __("admin.status.{$this->value}");
     }
 
     public function getColor(): string

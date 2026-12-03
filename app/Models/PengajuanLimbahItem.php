@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Support\PilihanLimbah;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
@@ -31,12 +32,12 @@ class PengajuanLimbahItem extends Model
 
     public function getSatuanLabelAttribute(): string
     {
-        return config("pengajuan.satuan.{$this->satuan}", (string) $this->satuan);
+        return PilihanLimbah::label('satuan', $this->satuan) ?? '';
     }
 
     public function getKemasanLabelAttribute(): ?string
     {
-        return $this->kemasan ? config("pengajuan.kemasan.{$this->kemasan}", $this->kemasan) : null;
+        return PilihanLimbah::label('kemasan', $this->kemasan);
     }
 
     /** Contoh: "Oli bekas (used oil) – 200 Liter (Drum)" */

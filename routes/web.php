@@ -3,6 +3,7 @@
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\PengajuanLimbahController;
+use App\Http\Controllers\Admin\GantiBahasaController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\App;
 use Illuminate\Support\Facades\Route;
@@ -84,6 +85,11 @@ Route::get('/set-locales/{locale}', function (Request $request, $locale) {
 })->name('set-locale');
 
 Route::post('/pesan', [ContactController::class, 'sendMail'])->name('message.post');
+
+// Ganti bahasa panel admin (dipakai tombol ID | EN di topbar /admin)
+Route::get('/admin/bahasa/{locale}', GantiBahasaController::class)
+    ->whereIn('locale', ['id', 'en'])
+    ->name('admin.bahasa');
 
 // PENGAJUAN LIMBAH (sengaja di luar page-cache: halaman berisi token CSRF)
 Route::controller(PengajuanLimbahController::class)

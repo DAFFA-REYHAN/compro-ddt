@@ -15,11 +15,11 @@ class ViewPengajuanLimbah extends ViewRecord
     {
         return [
             Actions\Action::make('whatsapp')
-                ->label('Chat WhatsApp')
+                ->label(__('admin.pengajuan.aksi.whatsapp'))
                 ->icon('heroicon-o-chat-bubble-left-right')
                 ->color('success')
                 ->url(fn (PengajuanLimbah $record) => 'https://wa.me/' . $record->telepon_wa . '?text=' . rawurlencode(
-                    "Halo {$record->nama_pic}, kami dari PT Dwi Damar Tirta menindaklanjuti pengajuan limbah {$record->kode}."
+                    __('admin.pengajuan.aksi.pesan_wa', ['nama' => $record->nama_pic, 'kode' => $record->kode])
                 ), shouldOpenInNewTab: true),
 
             PengajuanLimbahResource::aksiUbahStatus(Actions\Action::class),
