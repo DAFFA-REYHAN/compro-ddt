@@ -77,6 +77,10 @@
                             <i class="iconbase ti tabler-help-circle text-primary" ></i>
                             {{ __('nav.faq') }}
                         </a>
+                        <a href="{{ route('pengajuan.create') }}" class="dropdown-item-custom">
+                            <i class="iconbase ti tabler-clipboard-list text-danger" ></i>
+                            {{ __('nav.pengajuan') }}
+                        </a>
                     </div>
                 </li>
 
@@ -250,6 +254,7 @@
                         </a>
                     </li>
                     <li><a href="{{ url('/faq-limbah-b3') }}">{{ __('nav.faq') }}</a></li>
+                    <li><a href="{{ route('pengajuan.create') }}">{{ __('nav.pengajuan') }}</a></li>
                 </ul>
             </li>
 

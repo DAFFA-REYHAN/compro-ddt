@@ -22,4 +22,5 @@ return [
     'svc_transporter' => 'Hazardous Waste Transporter',
     'svc_tank' => 'Ship Tank Cleaning',
     'faq' => 'FAQ',
+    'pengajuan' => 'Request a Pickup',
 ];

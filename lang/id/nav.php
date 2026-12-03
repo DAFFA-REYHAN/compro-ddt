@@ -22,4 +22,5 @@ return [
     'svc_transporter' => 'Transporter Limbah B3',
     'svc_tank' => 'Tank Cleaning Kapal',
     'faq' => 'Tanya Jawab (FAQ)',
+    'pengajuan' => 'Ajukan Penjemputan',
 ];
