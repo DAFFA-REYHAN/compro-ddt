@@ -24,17 +24,13 @@
 
                     {{-- CTA utama --}}
                     <div class="hero-desc" data-aos="fade-right" data-aos-delay="300">
-                        <div class="row">
-                            <div class="col-6">
-                                <a href="#layanan" class="btn btn-primary w-100 py-3">
-                                    <span>{{ __('home.serviceButton') }}</span>
-                                </a>
-                            </div>
-                            <div class="col-6">
-                                <a href="/dokumen" class="btn btn-outline-primary w-100 py-3">
-                                    <span>{{ __('home.legal') }}</span>
-                                </a>
-                            </div>
+                        <div class="hero-cta">
+                            <a href="{{ route('pengajuan.create') }}" class="cta-btn cta-btn-utama">
+                                <i class="iconbase ti tabler-clipboard-list" aria-hidden="true"></i>
+                                {{ __('cta.ajukan_limbah') }}
+                            </a>
+                            <a href="#cara-kerja" class="cta-btn cta-btn-ghost">{{ __('cta.cara.badge') }}</a>
+                            <p class="hero-cta-note">{{ __('cta.hero_note') }}</p>
                         </div>
                     </div>
                     <div class="hero-trust" data-aos="fade-up" data-aos-delay="350">
@@ -68,8 +64,9 @@
                                     <div class="card-body d-flex align-items-center gap-3 text-center border rounded">
                                         <div>
                                             <span class="hero-trust-label d-block">{{ __('home.license_label') }}</span>
-                                            <span
-                                                class="hero-trust-value d-block">{{ __('home.license_value') }}</span>
+                                            {{-- Ganti tombol "Perizinan Kami" lama: seluruh kartu menuju halaman dokumen --}}
+                                            <a href="{{ url('/dokumen') }}"
+                                                class="hero-trust-value d-block stretched-link text-decoration-none">{{ __('home.license_value') }}</a>
                                         </div>
                                     </div>
                                 </div>

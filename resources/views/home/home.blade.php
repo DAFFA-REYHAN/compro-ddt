@@ -6,6 +6,7 @@
 @section('content')
     @include('home._hero')
     @include('home._service')
+    @include('home._cara-kerja')
     @include('home._about_us')
     @include('home._client')
     @include('home._contact_us')

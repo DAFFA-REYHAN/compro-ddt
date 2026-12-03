@@ -741,3 +741,8 @@
         height: 70px;
     }
 }
+
+/* Perbaikan lebar ponsel: email panjang + tombol "Salin" boleh turun baris */
+.location-info .info-item > div { min-width: 0; }
+.location-info .info-item .d-flex { flex-wrap: wrap; }
+.location-info .info-item a { overflow-wrap: anywhere; }

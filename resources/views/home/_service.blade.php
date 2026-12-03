@@ -62,6 +62,7 @@
                     <p class="service-text">
                         {{ __('home.card4Description') }}
                     </p>
+                    <a href="{{ url('/kontak-kami') }}" class="small fw-semibold d-inline-block mt-2">{{ __('cta.layanan_link.konsultasi') }} →</a>
                 </div>
             </div>
 
