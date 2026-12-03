@@ -41,6 +41,8 @@
 
     <!-- <link rel="stylesheet" href="{{ asset('/assets/template/vendor/fonts/iconify-icons.css') }}" /> -->
     <link rel="stylesheet" href="{{ asset('/assets/template/css/iconify.css') }}" />
+    {{-- Ikon Tabler yang belum ada di iconify.css template --}}
+    <link rel="stylesheet" href="{{ asset('/assets/css/icons-tambahan.css') }}" />
 
     <!-- Core CSS -->
 
