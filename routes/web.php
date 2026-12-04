@@ -82,7 +82,7 @@ Route::get('/set-locales/{locale}', function (Request $request, $locale) {
     App::setLocale($locale);
 
     return back();
-})->name('set-locale');
+})->name('set-locales'); // nama unik: 'set-locale' sudah dipakai route di atas (bentrok membuat route:cache gagal)
 
 Route::post('/pesan', [ContactController::class, 'sendMail'])->name('message.post');
 
