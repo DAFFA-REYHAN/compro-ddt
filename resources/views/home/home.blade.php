@@ -21,3 +21,8 @@
     <script src="https://unpkg.com/aos@next/dist/aos.js" defer></script>
     <script src="{{ asset('assets/js/home.js') }}" defer></script>
 @endpush
+
+{{-- Popup pengumuman relokasi kantor (efektif 12 Des 2026) --}}
+@push('scripts')
+    @include('partials.popup-relokasi')
+@endpush
