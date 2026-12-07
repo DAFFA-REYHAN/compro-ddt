@@ -72,6 +72,18 @@
                         </div>
                     </div>
                 </div>
+
+                {{-- Ajakan ke form pengajuan penjemputan limbah --}}
+                <div class="kontak-pengajuan mt-4">
+                    <div class="kontak-pengajuan__ikon"><i class="iconbase ti tabler-truck-delivery"></i></div>
+                    <div class="kontak-pengajuan__teks">
+                        <div class="fw-semibold">{{ __('contact.pickup_title') }}</div>
+                        <div class="small text-muted">{{ __('contact.pickup_text') }}</div>
+                    </div>
+                    <a href="{{ route('pengajuan.create') }}" class="btn btn-primary btn-sm kontak-pengajuan__btn">
+                        {{ __('contact.pickup_button') }}
+                    </a>
+                </div>
             </div>
 
             {{-- Kolom kanan: form --}}
@@ -288,4 +300,19 @@
             });
         });
     </script>
+@endpush
+
+@push('styles')
+    <style>
+        .kontak-pengajuan{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:12px;
+            background:#f5f7ff;border:1px solid rgba(0,102,255,.18);}
+        .kontak-pengajuan__ikon{flex:none;width:44px;height:44px;border-radius:10px;display:grid;place-items:center;
+            background:linear-gradient(135deg,#003d99,#0f78ed);color:#fff;font-size:22px;}
+        .kontak-pengajuan__teks{flex:1;min-width:0;line-height:1.4;}
+        .kontak-pengajuan__btn{flex:none;white-space:nowrap;border-radius:8px;}
+        @media (max-width:575.98px){
+            .kontak-pengajuan{flex-wrap:wrap;}
+            .kontak-pengajuan__btn{width:100%;}
+        }
+    </style>
 @endpush

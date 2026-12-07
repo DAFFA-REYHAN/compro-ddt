@@ -55,4 +55,9 @@ return [
 
     'form_submit' => 'Kirim Pesan',
     'form_sending' => 'Mengirim...',
+
+    // Ajakan ke form pengajuan penjemputan
+    'pickup_title'  => 'Mau jadwalkan penjemputan limbah?',
+    'pickup_text'   => 'Isi form pengajuan: jenis limbah, volume, dan lokasi. Tim kami menghubungi Anda untuk penawaran.',
+    'pickup_button' => 'Isi Form Pengajuan',
 ];

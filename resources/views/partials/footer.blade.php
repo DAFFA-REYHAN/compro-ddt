@@ -81,6 +81,9 @@
                         <li class="mb-2"><a href="{{ url('/transporter-pengumpul-limbah-b3-batam') }}" class="footer-link">{{ __('nav.svc_transporter') }}</a></li>
                         <li class="mb-2"><a href="{{ url('/pembersihan-tangki-kapal-tank-cleaning') }}" class="footer-link">{{ __('nav.svc_tank') }}</a></li>
                         <li class="mb-2"><a href="{{ url('/faq-limbah-b3') }}" class="footer-link">{{ __('nav.faq') }}</a></li>
+                        @unless (request()->routeIs('home'))
+                            <li class="mb-2"><a href="{{ route('pengajuan.create') }}" class="footer-link">{{ __('nav.pengajuan') }}</a></li>
+                        @endunless
                     </ul>
                 </div>
 

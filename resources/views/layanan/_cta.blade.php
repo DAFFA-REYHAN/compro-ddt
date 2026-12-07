@@ -15,6 +15,9 @@
                 </p>
             </div>
             <div class="lyn-cta-actions">
+                <a class="btn btn-light btn-lg" href="{{ route('pengajuan.create') }}">
+                    <i class="iconbase ti tabler-clipboard-list me-1"></i> Isi Form Pengajuan
+                </a>
                 <a class="btn btn-success btn-lg" target="_blank" rel="noopener"
                     href="https://wa.me/{{ $biz['whatsapp_wa'] }}?text={{ rawurlencode($waText) }}">
                     <i class="iconbase ti tabler-brand-whatsapp me-1"></i> WhatsApp {{ $biz['whatsapp'] }}

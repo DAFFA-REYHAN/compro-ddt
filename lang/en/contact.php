@@ -56,4 +56,8 @@ return [
 
     'form_sending'  => 'Sending...',
 
+    // Ajakan ke form pengajuan penjemputan
+    'pickup_title'  => 'Need a waste pickup?',
+    'pickup_text'   => 'Fill in the request form: waste type, volume, and location. Our team will contact you with a quotation.',
+    'pickup_button' => 'Request a Pickup',
 ];
