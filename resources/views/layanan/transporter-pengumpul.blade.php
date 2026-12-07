@@ -106,6 +106,19 @@
         </div>
     </section>
 
+    @include('layanan._alur', [
+        'judul'    => 'Cara kerja penjemputan limbah B3',
+        'subjudul' => 'Dari pengajuan sampai dokumen di tangan Anda, setiap langkah tercatat dan sesuai regulasi.',
+        'ctaForm'  => true,
+        'langkah'  => [
+            ['ikon' => 'form',    'judul' => 'Kirim pengajuan', 'teks' => 'Isi form pengajuan atau chat WhatsApp: jenis limbah, perkiraan volume, kemasan, dan lokasi penjemputan.', 'hasil' => 'Sekitar 3 menit'],
+            ['ikon' => 'cek',     'judul' => 'Penawaran & jadwal', 'teks' => 'Kami cek kesesuaian limbah dengan izin kami, mengirim penawaran tertulis, lalu menyepakati jadwal angkut.', 'hasil' => 'Penawaran tertulis'],
+            ['ikon' => 'kemasan', 'judul' => 'Persiapan di lokasi', 'teks' => 'Limbah dikemas dan diberi simbol serta label B3 sesuai karakteristiknya sebelum dimuat.', 'hasil' => 'Kemasan & label B3'],
+            ['ikon' => 'truk',    'judul' => 'Penjemputan armada berizin', 'teks' => 'Truk berizin angkutan limbah B3 datang sesuai jadwal, sekali angkut maupun rutin.', 'hasil' => 'Manifest elektronik'],
+            ['ikon' => 'dokumen', 'judul' => 'Dokumen untuk pelaporan', 'teks' => 'Limbah dibawa ke gudang berizin kami di KPLI Kabil, dan Anda menerima dokumen pengangkutan untuk pelaporan.', 'hasil' => 'Siap dilaporkan'],
+        ],
+    ])
+
     <section class="lyn-section lyn-alt">
         <div class="container">
             <div class="row g-5">

@@ -113,28 +113,27 @@
         </div>
     </section>
 
+    @include('layanan._alur', [
+        'judul'    => 'Alur pengelolaan limbah B3 bersama DDT',
+        'subjudul' => 'Lima langkah dari konsultasi sampai dokumen pelaporan. Anda cukup menyiapkan limbahnya, sisanya kami urus.',
+        'ctaForm'  => true,
+        'langkah'  => [
+            ['ikon' => 'cek',       'judul' => 'Konsultasi & identifikasi', 'teks' => 'Anda kirim jenis, volume, dan foto limbah. Kami tentukan kode limbah, kemasan, dan jadwal.', 'hasil' => 'Penawaran tertulis'],
+            ['ikon' => 'kemasan',   'judul' => 'Pengemasan & pelabelan', 'teks' => 'Limbah dikemas dan diberi simbol serta label B3 sesuai karakteristiknya.', 'hasil' => 'Label B3 sesuai aturan'],
+            ['ikon' => 'truk',      'judul' => 'Penjemputan dengan manifest', 'teks' => 'Armada berizin menjemput di lokasi Anda; manifest elektronik diterbitkan untuk setiap pengangkutan.', 'hasil' => 'Manifest elektronik'],
+            ['ikon' => 'gudang',    'judul' => 'Penyimpanan sementara berizin', 'teks' => 'Limbah disimpan di gudang kami di KPLI Kabil yang dilengkapi APAR, spill kit, safety shower, dan alarm.', 'hasil' => 'Gudang KPLI Kabil'],
+            ['ikon' => 'daurulang', 'judul' => 'Pengiriman ke pengolah akhir', 'teks' => 'Limbah dikirim ke pemanfaat/pengolah berizin mitra kami, dan Anda menerima dokumen untuk pelaporan.', 'hasil' => 'Dokumen untuk pelaporan'],
+        ],
+    ])
+
     <section class="lyn-section lyn-alt">
         <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6">
-                    <h2>Alur pengelolaan limbah B3 bersama DDT</h2>
-                    <ol class="lyn-steps">
-                        <li><strong>Konsultasi &amp; identifikasi</strong>Anda kirim jenis, volume, dan foto limbah. Kami tentukan kode limbah, kemasan, dan jadwal.</li>
-                        <li><strong>Pengemasan &amp; pelabelan</strong>Limbah dikemas dan diberi simbol serta label B3 sesuai karakteristiknya.</li>
-                        <li><strong>Penjemputan dengan manifest</strong>Armada berizin menjemput di lokasi Anda; manifest elektronik diterbitkan untuk setiap pengangkutan.</li>
-                        <li><strong>Penyimpanan sementara berizin</strong>Limbah disimpan di gudang kami di KPLI Kabil yang dilengkapi APAR, spill kit, safety shower, dan alarm.</li>
-                        <li><strong>Pengiriman ke pengolah akhir</strong>Limbah dikirim ke pemanfaat/pengolah berizin mitra kami, dan Anda menerima dokumen untuk pelaporan.</li>
-                    </ol>
-                </div>
-                <div class="col-lg-6">
-                    <h2>Kenapa perusahaan di Batam memilih DDT</h2>
-                    <div class="row g-3">
-                        <div class="col-sm-6"><div class="lyn-card"><i class="iconbase ti tabler-file-certificate"></i><h3>Izin lengkap</h3><p>Persetujuan teknis &amp; SLO pengumpulan limbah B3 dari KLHK dan Pemprov Kepri, plus izin angkutan seluruh armada.</p></div></div>
-                        <div class="col-sm-6"><div class="lyn-card"><i class="iconbase ti tabler-building-warehouse"></i><h3>Kapasitas gudang besar</h3><p>Empat gudang penyimpanan di KPLI Kabil dengan total luas sekitar 4.300 m².</p></div></div>
-                        <div class="col-sm-6"><div class="lyn-card"><i class="iconbase ti tabler-truck"></i><h3>Armada sendiri</h3><p>Truk bak, wing box, crane, dan truk tangki 24 ton untuk limbah padat maupun cair.</p></div></div>
-                        <div class="col-sm-6"><div class="lyn-card"><i class="iconbase ti tabler-clock-hour-4"></i><h3>Berpengalaman sejak 2009</h3><p>Melayani industri manufaktur, galangan kapal, logistik, dan oil &amp; gas di Batam.</p></div></div>
-                    </div>
-                </div>
+            <h2>Kenapa perusahaan di Batam memilih DDT</h2>
+            <div class="row g-3">
+                <div class="col-sm-6 col-lg-3"><div class="lyn-card"><i class="iconbase ti tabler-file-certificate"></i><h3>Izin lengkap</h3><p>Persetujuan teknis &amp; SLO pengumpulan limbah B3 dari KLHK dan Pemprov Kepri, plus izin angkutan seluruh armada.</p></div></div>
+                <div class="col-sm-6 col-lg-3"><div class="lyn-card"><i class="iconbase ti tabler-building-warehouse"></i><h3>Kapasitas gudang besar</h3><p>Empat gudang penyimpanan di KPLI Kabil dengan total luas sekitar 4.300 m².</p></div></div>
+                <div class="col-sm-6 col-lg-3"><div class="lyn-card"><i class="iconbase ti tabler-truck"></i><h3>Armada sendiri</h3><p>Truk bak, wing box, crane, dan truk tangki 24 ton untuk limbah padat maupun cair.</p></div></div>
+                <div class="col-sm-6 col-lg-3"><div class="lyn-card"><i class="iconbase ti tabler-clock-hour-4"></i><h3>Berpengalaman sejak 2009</h3><p>Melayani industri manufaktur, galangan kapal, logistik, dan oil &amp; gas di Batam.</p></div></div>
             </div>
         </div>
     </section>
