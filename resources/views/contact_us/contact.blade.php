@@ -4,18 +4,6 @@
 
 @section('content')
 <section id="kontak-kami" class="container py-5 py-md-6">
-    {{-- Pengunjung yang ingin penjemputan diarahkan ke form pengajuan --}}
-    <div class="cta-kontak">
-        <div>
-            <h2>{{ __('cta.kontak.judul') }}</h2>
-            <p>{{ __('cta.kontak.teks') }}</p>
-        </div>
-        <a href="{{ route('pengajuan.create') }}" class="cta-btn cta-btn-utama">
-            <i class="iconbase ti tabler-clipboard-list" aria-hidden="true"></i>
-            {{ __('cta.ajukan_limbah') }}
-        </a>
-    </div>
-
     <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
         <div class="row g-0 flex-column-reverse flex-md-row">
 

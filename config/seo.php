@@ -45,7 +45,6 @@ return [
         ['path' => '/transporter-pengumpul-limbah-b3-batam',  'priority' => '0.9'],
         ['path' => '/pembersihan-tangki-kapal-tank-cleaning', 'priority' => '0.9'],
         ['path' => '/faq-limbah-b3',                          'priority' => '0.8'],
-        ['path' => '/pengajuan-limbah',                       'priority' => '0.8'],
         ['path' => '/layanan-kami',                           'priority' => '0.8'],
         ['path' => '/fasilitas',                              'priority' => '0.7'],
         ['path' => '/dokumen',                                'priority' => '0.7'],

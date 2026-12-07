@@ -77,10 +77,6 @@
                             <i class="iconbase ti tabler-help-circle text-primary" ></i>
                             {{ __('nav.faq') }}
                         </a>
-                        <a href="{{ route('pengajuan.create') }}" class="dropdown-item-custom">
-                            <i class="iconbase ti tabler-clipboard-list text-danger" ></i>
-                            {{ __('nav.pengajuan') }}
-                        </a>
                     </div>
                 </li>
 
@@ -159,15 +155,11 @@
                     </div>
                 </li>
 
-                {{-- CTA utama: form pengajuan + ikon ke halaman kontak --}}
-                <li class="nav-link-item nav-cta-group">
-                    <a href="{{ url('/kontak-kami') }}" class="nav-cta-kontak {{ Request::is('kontak-kami') ? 'active' : '' }}"
-                        title="{{ __('nav.contact') }}" aria-label="{{ __('nav.contact') }}">
-                        <i class="iconbase ti tabler-phone" aria-hidden="true"></i>
-                    </a>
-                    <a href="{{ route('pengajuan.create') }}" class="btn-nav-cta">
-                        <i class="iconbase ti tabler-clipboard-list" aria-hidden="true"></i>
-                        {{ __('cta.ajukan') }}
+                {{-- Hubungi Kami (CTA) --}}
+                <li class="nav-link-item">
+                    <a href="{{ url('/kontak-kami') }}" class="btn-nav-cta">
+                        <i class="iconbase ti tabler-phone" ></i>
+                        {{ __('nav.contact') }}
                     </a>
                 </li>
             </ul>
@@ -258,7 +250,6 @@
                         </a>
                     </li>
                     <li><a href="{{ url('/faq-limbah-b3') }}">{{ __('nav.faq') }}</a></li>
-                    <li><a href="{{ route('pengajuan.create') }}">{{ __('nav.pengajuan') }}</a></li>
                 </ul>
             </li>
 
@@ -302,17 +293,9 @@
 
             {{-- Hubungi Kami --}}
             <li>
-                <a href="{{ url('/kontak-kami') }}" class="{{ Request::is('kontak-kami') ? 'active' : '' }}">
+                <a href="{{ url('/kontak-kami') }}" class="btn-cta-mobile">
                     <i class="iconbase ti tabler-phone" ></i>
                     <span>{{ __('nav.contact') }}</span>
-                </a>
-            </li>
-
-            {{-- CTA utama --}}
-            <li>
-                <a href="{{ route('pengajuan.create') }}" class="btn-cta-mobile">
-                    <i class="iconbase ti tabler-clipboard-list" ></i>
-                    <span>{{ __('cta.ajukan') }}</span>
                 </a>
             </li>
         </ul>

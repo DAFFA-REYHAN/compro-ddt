@@ -43,11 +43,6 @@
     <link rel="stylesheet" href="{{ asset('/assets/template/css/iconify.css') }}" />
     {{-- Ikon Tabler yang belum ada di iconify.css template --}}
     <link rel="stylesheet" href="{{ asset('/assets/css/icons-tambahan.css') }}" />
-    {{-- Ajakan ke form pengajuan (tombol, cara kerja, banner bawah, bar ponsel) --}}
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap" />
-    <link rel="stylesheet" href="{{ asset('/assets/css/cta.css') }}?v=1" />
 
     <!-- Core CSS -->
 
@@ -82,17 +77,7 @@
 
 </head>
 
-@php
-    // Halaman yang sudah punya ajakan sendiri tidak perlu banner bawah.
-    $tanpaBanner = request()->is(
-        'kontak-kami', 'pengajuan-limbah', 'pengajuan-limbah/*',
-        'pengelolaan-limbah-b3-batam', 'transporter-pengumpul-limbah-b3-batam',
-        'pembersihan-tangki-kapal-tank-cleaning', 'faq-limbah-b3'
-    );
-    // Bar ajakan ponsel disembunyikan di halaman form itu sendiri.
-    $barPonsel = ! request()->is('pengajuan-limbah', 'pengajuan-limbah/*');
-@endphp
-<body style="scrollbar-behavior: smooth !important;" @class(['has-cta-mobile' => $barPonsel])>
+<body style="scrollbar-behavior: smooth !important;">
     <!-- <script src="{{ asset('/assets/template/vendor/js/dropdown-hover.js') }}"></script> -->
     <!-- <script src="{{ asset('/assets/template/vendor/js/mega-dropdown.js') }}"></script> -->
 
@@ -101,17 +86,33 @@
     <div data-bs-spy="scroll" class="scrollspy-example">
         <main>
             @yield('content')
-            @unless ($tanpaBanner)
-                @include('partials.cta-band')
-            @endunless
+            @if (!request()->is('kontak-kami'))
+                {{-- CTA --}}
+                <section class="py-5">
+                    <div class="container text">
+                        <div
+                            class="d-flex flex-column flex-md-row align-items-center align-items-md-center justify-content-between gap-3 p-4 rounded-3 border">
+                            <div class="text-center text-md-start">
+                                <h5 class="mb-1">
+                                    {{ __('about.cta_title') }}
+                                </h5>
+                                <p class="mb-0 text-muted">
+                                    {{ __('about.cta_text') }}
+                                </p>
+                            </div>
+                            <div class="text-center text-md-start">
+                                <a href="{{ url('/kontak-kami') }}" class="btn btn-primary px-4">
+                                    {{ __('about.cta_button') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            @endif
         </main>
     </div>
 
     @include('partials.footer')
-
-    @if ($barPonsel)
-        @include('partials.cta-mobile')
-    @endif
 
     <!-- Core JS -->
     <script src="{{ asset('/assets/template/vendor/libs/popper/popper.js') }}"></script>
@@ -267,10 +268,10 @@
                     <i class="iconbase ti tabler-mail" aria-hidden="true"></i>
                 </button>
 
-                <button type="button" class="fab-item" role="menuitem" aria-label="{{ __('cta.ajukan_limbah') }}"
-                    onclick="window.location.href='{{ route('pengajuan.create') }}'">
-                    <span class="fab-label">{{ __('cta.ajukan') }}</span>
-                    <i class="iconbase ti tabler-clipboard-list" aria-hidden="true"></i>
+                <button type="button" class="fab-item" role="menuitem" aria-label="Buka halaman formulir quotation"
+                    onclick="window.location.href='{{ route('contact') }}'">
+                    <span class="fab-label">Get Quotation</span>
+                    <i class="iconbase ti tabler-file-text" aria-hidden="true"></i>
                 </button>
             </div>
 
