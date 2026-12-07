@@ -24,7 +24,7 @@ return [
     'card_contact_title' => 'Direct Contact',
     'card_contact_phone' => 'Phone: (0778) 3582877 / 7355372',
     'card_contact_whatsapp' => 'WhatsApp: +62 811-6933-777',
-    'card_contact_email_main' => 'Email: gufron.wiguna@dwidamartirta.co.id',
+    'card_contact_email_main' => 'Email: daffa@dwidamartirta.co.id',
     'card_contact_email_alt' => 'Admin: admin@dwidamartirta.co.id',
 
     // Small cards

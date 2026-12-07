@@ -111,13 +111,13 @@
                                 <strong>{{ __('footer.email') }}</strong><br>
 
                                 <div class="d-flex align-items-center gap-2 mb-2">
-                                    <a href="mailto:gufron.wiguna@dwidamartirta.co.id" class="footer-link fw-bold mb-0">
-                                        gufron.wiguna@dwidamartirta.co.id
+                                    <a href="mailto:daffa@dwidamartirta.co.id" class="footer-link fw-bold mb-0">
+                                        daffa@dwidamartirta.co.id
                                     </a>
 
                                     <button type="button"
                                         class="btn btn-sm btn-outline-light d-inline-flex align-items-center gap-1 copy-btn p-1"
-                                        data-copy="gufron.wiguna@dwidamartirta.co.id">
+                                        data-copy="daffa@dwidamartirta.co.id">
                                         <span class="copy-icon">
                                             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
                                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
