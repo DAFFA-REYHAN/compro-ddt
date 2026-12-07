@@ -13,12 +13,12 @@
 
 @push('styles')
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <link rel="stylesheet" href="{{ asset('assets/css/home.css') }}"/>
+    <link rel="stylesheet" href="{{ \App\Support\Aset::url('assets/css/home.css') }}"/>
 @endpush
 
 @push('scripts')
     <script src="https://unpkg.com/aos@next/dist/aos.js" defer></script>
-    <script src="{{ asset('assets/js/home.js') }}" defer></script>
+    <script src="{{ \App\Support\Aset::url('assets/js/home.js') }}" defer></script>
 @endpush
 
 {{-- Popup pengumuman (diatur dari admin: Website → Pengumuman Popup) --}}

@@ -50,7 +50,7 @@
 @endphp
 
 @push('styles')
-    <link rel="stylesheet" href="{{ asset('assets/css/layanan.css') }}" />
+    <link rel="stylesheet" href="{{ \App\Support\Aset::url('assets/css/layanan.css') }}" />
 @endpush
 
 @section('content')

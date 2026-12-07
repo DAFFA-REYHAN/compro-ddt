@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap" />
-    <link rel="stylesheet" href="{{ asset('assets/css/pengajuan.css') }}?v=2" />
+    <link rel="stylesheet" href="{{ \App\Support\Aset::url('assets/css/pengajuan.css') }}" />
 @endpush
 
 @php
@@ -322,5 +322,5 @@
             frekuensi: @json(config('pengajuan.frekuensi')),
         };
     </script>
-    <script src="{{ asset('assets/js/pengajuan.js') }}?v=2" defer></script>
+    <script src="{{ \App\Support\Aset::url('assets/js/pengajuan.js') }}" defer></script>
 @endpush

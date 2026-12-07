@@ -42,7 +42,7 @@
     <!-- <link rel="stylesheet" href="{{ asset('/assets/template/vendor/fonts/iconify-icons.css') }}" /> -->
     <link rel="stylesheet" href="{{ asset('/assets/template/css/iconify.css') }}" />
     {{-- Ikon Tabler yang belum ada di iconify.css template --}}
-    <link rel="stylesheet" href="{{ asset('/assets/css/icons-tambahan.css') }}" />
+    <link rel="stylesheet" href="{{ \App\Support\Aset::url('assets/css/icons-tambahan.css') }}" />
 
     <!-- Core CSS -->
 
@@ -51,9 +51,9 @@
     <link rel="stylesheet" href="{{ asset('/assets/template/vendor/css/core.css') }}" defer />
     <link rel="stylesheet" href="{{ asset('/assets/template/css/demo.css') }}" />
     <link rel="stylesheet" href="{{ asset('/assets/template/vendor/css/pages/front-page.css') }}" />
-    <link rel="stylesheet" href="{{ asset('/assets/css/app.css') }}" />
-    <link rel="stylesheet" href="{{ asset('/assets/css/navbar.css') }}" />
-    <link rel="stylesheet" href="{{ asset('/assets/css/navbar-rapi.css') }}" />
+    <link rel="stylesheet" href="{{ \App\Support\Aset::url('assets/css/app.css') }}" />
+    <link rel="stylesheet" href="{{ \App\Support\Aset::url('assets/css/navbar.css') }}" />
+    <link rel="stylesheet" href="{{ \App\Support\Aset::url('assets/css/navbar-rapi.css') }}" />
 
 
 
@@ -118,8 +118,8 @@
     <!-- Core JS -->
     <script src="{{ asset('/assets/template/vendor/libs/popper/popper.js') }}"></script>
     <script src="{{ asset('/assets/template/vendor/js/bootstrap.js') }}"></script>
-    <script src="{{ asset('/assets/js/app.js') }}"></script>
-    <script src="{{ asset('/assets/js/navbar.js') }}"></script>
+    <script src="{{ \App\Support\Aset::url('assets/js/app.js') }}"></script>
+    <script src="{{ \App\Support\Aset::url('assets/js/navbar.js') }}"></script>
     <!-- <script src="{{ asset('/assets/template/vendor/libs/node-waves/node-waves.js') }}"></script> -->
     <script src="{{ asset('/assets/template/vendor/libs/pickr/pickr.js') }}"></script>
 
