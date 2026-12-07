@@ -1,6 +1,6 @@
 @extends('app')
 @section('title', __('contact.page_title'))
-@section('meta_description', 'Hubungi PT Dwi Damar Tirta, Jl. Letjend Suprapto No.1, Batu Aji, Batam. WhatsApp +62 811-6933-777, telepon (0778) 3582877. Minta penawaran pengelolaan limbah B3.')
+@section('meta_description', 'Hubungi PT Dwi Damar Tirta, ' . config('seo.business.street') . ', ' . config('seo.business.district') . ', Batam. WhatsApp ' . config('seo.business.whatsapp') . ', telepon ' . \App\Support\Kontak::telepon() . '. Minta penawaran pengelolaan limbah B3.')
 
 @section('content')
 <section id="kontak-kami" class="container py-5 py-md-6">

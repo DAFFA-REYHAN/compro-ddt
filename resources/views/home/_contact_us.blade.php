@@ -1,3 +1,4 @@
+@use('App\Support\Kontak')
  <section class="section-padding">
      <div class="container">
          <div class="section-header text-center mb-5" data-aos="fade-up">
@@ -18,8 +19,7 @@
                              <i class="iconbase ti tabler-building"></i>
                              <div>
                                  <strong>{{ __('home.address') }}</strong>
-                                 <p>Jl. Letjend Suprapto No.1, Kibing, Kec. Batu Aji, Kota Batam, Kepulauan Riau 29424
-                                 </p>
+                                 <p>{{ Kontak::alamat() }}</p>
                              </div>
                          </div>
 
@@ -27,7 +27,7 @@
                              <i class="iconbase ti tabler-phone"></i>
                              <div>
                                  <strong>{{ __('home.telephone') }}</strong>
-                                 <p>(0778) 3582877, 7355372</p>
+                                 <p><a href="tel:{{ Kontak::tel(Kontak::telepon()) }}" class="text-reset">{{ Kontak::teleponLengkap() }}</a></p>
                              </div>
                          </div>
 
@@ -35,49 +35,28 @@
                              <i class="iconbase ti tabler-mail"></i>
                              <div>
                                  <strong>Email</strong>
-                                 <div class="d-flex align-items-center gap-2 mb-2">
-                                     <a href="mailto:daffa@dwidamartirta.co.id"
-                                         class="footer-link mb-0 text-dark">
-                                         daffa@dwidamartirta.co.id
-                                     </a>
+                                 @foreach (Kontak::email() as $email)
+                                     <div class="d-flex align-items-center gap-2 {{ $loop->last ? '' : 'mb-2' }}">
+                                         <a href="mailto:{{ $email }}" class="footer-link mb-0 text-dark">
+                                             {{ $email }}
+                                         </a>
 
-                                     <button type="button"
-                                         class="btn btn-sm btn-outline-primary d-inline-flex align-items-center gap-1 copy-btn p-1"
-                                         data-copy="daffa@dwidamartirta.co.id">
-                                         <span class="copy-icon">
-                                             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
-                                                 viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                 <rect x="8" y="8" width="12" height="12" rx="2"></rect>
-                                                 <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2">
-                                                 </path>
-                                             </svg>
-                                         </span>
-                                         <span class="copy-label">Salin</span>
-                                     </button>
-                                 </div>
-
-                                 <div class="d-flex align-items-center gap-2">
-                                     <a href="mailto:admin@dwidamartirta.co.id" class="footer-link mb-0 text-dark">
-                                         admin@dwidamartirta.co.id
-                                     </a>
-
-                                     <button type="button"
-                                         class="btn btn-sm btn-outline-primary d-inline-flex align-items-center gap-1 copy-btn p-1"
-                                         data-copy="admin@dwidamartirta.co.id">
-                                         <span class="copy-icon">
-                                             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
-                                                 viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                 <rect x="8" y="8" width="12" height="12" rx="2">
-                                                 </rect>
-                                                 <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2">
-                                                 </path>
-                                             </svg>
-                                         </span>
-                                         <span class="copy-label">Salin</span>
-                                     </button>
-                                 </div>
+                                         <button type="button"
+                                             class="btn btn-sm btn-outline-primary d-inline-flex align-items-center gap-1 copy-btn p-1"
+                                             data-copy="{{ $email }}">
+                                             <span class="copy-icon">
+                                                 <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                     stroke-linecap="round" stroke-linejoin="round">
+                                                     <rect x="8" y="8" width="12" height="12" rx="2"></rect>
+                                                     <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2">
+                                                     </path>
+                                                 </svg>
+                                             </span>
+                                             <span class="copy-label">Salin</span>
+                                         </button>
+                                     </div>
+                                 @endforeach
                              </div>
                          </div>
 
@@ -90,38 +69,22 @@
                          </div>
                      </div>
                      <div class="d-flex flex-column flex-md-row gap-3 mt-2 mb-3 justify-content-start">
-                         <!-- Kartu WhatsApp Direktur Utama -->
-                         <!-- <a href="https://wa.me/6281277000789?text=Halo%20Pak%20Gufron%20Wiguna,%20Direktur%20Utama%20PT%20Dwi%20Damar%20Tirta.%20Saya%20mendapatkan%20kontak%20Bapak%20dari%20website%20dwidamartirta.co.id."
-                             target="_blank" rel="noopener"
-                             class="btn btn-success text-start d-flex align-items-center gap-2 px-3 py-2">
-                             <i class="ti tabler-brand-whatsapp fs-5"></i>
-                             <div class="small">
-                                 <div class="fw-bold">Gufron Wiguna</div>
-                                 <div class="text-white-50">Direktur Utama</div>
-                             </div>
-                         </a> -->
-
-                         <a href="https://wa.me/628116933777?text=Halo%20Pak%20Gufron%20Wiguna,%20Direktur%20Utama%20PT%20Dwi%20Damar%20Tirta.%20Saya%20mendapatkan%20kontak%20Bapak%20dari%20website%20dwidamartirta.co.id."
-                             target="_blank" rel="noopener"
-                             class="btn btn-success text-start d-flex align-items-center gap-2 px-3 py-2">
-                             <i class="ti tabler-brand-whatsapp fs-5"></i>
-                             <div class="small">
-                                 <div class="fw-bold">Admin</div>
-                                 <div class="text-white-50">Dwi Damar Tirta</div>
-                             </div>
-                         </a>
-                         <a href="https://wa.me/6285881839674?text=Halo%20Daffa,%20PT%20Dwi%20Damar%20Tirta.%20Saya%20mendapatkan%20kontak%20Bapak%20dari%20website%20dwidamartirta.co.id."
-                             target="_blank" rel="noopener"
-                             class="btn btn-success text-start d-flex align-items-center gap-2 px-3 py-2">
-                             <i class="ti tabler-brand-whatsapp fs-5"></i>
-                             <div class="small">
-                                 <div class="fw-bold">Daffa</div>
-                                 <div class="text-white-50">Dwi Damar Tirta</div>
-                             </div>
-                         </a>
+                         @foreach (Kontak::whatsapp() as $wa)
+                             <a href="{{ Kontak::waLink($wa['nomor'], $wa['pesan'] ?? null) }}"
+                                 target="_blank" rel="noopener"
+                                 class="btn btn-success text-start d-flex align-items-center gap-2 px-3 py-2">
+                                 <i class="ti tabler-brand-whatsapp fs-5"></i>
+                                 <div class="small">
+                                     <div class="fw-bold">{{ $wa['nama'] }}</div>
+                                     @if (! empty($wa['keterangan']))
+                                         <div class="text-white-50">{{ $wa['keterangan'] }}</div>
+                                     @endif
+                                 </div>
+                             </a>
+                         @endforeach
                      </div>
 
-                     <a href="https://maps.app.goo.gl/pP6vwMbKsHZrHrBD9" target="_blank"
+                     <a href="{{ Kontak::mapsUrl() }}" target="_blank"
                          class="btn-primary-modern w-100">
                          <span>{{ __('home.btnOpenMaps') }}</span>
                          <i class="iconbase ti tabler-external-link"></i>

@@ -257,7 +257,7 @@
         <div class="fab-wrapper">
             <div class="fab-menu" id="fabMenu" role="menu" aria-label="Pilihan cara menghubungi PT Dwi Damar Tirta">
                 <button type="button" class="fab-item" role="menuitem" aria-label="Hubungi via WhatsApp"
-                    onclick="window.open('https://wa.me/628116933777?text=Halo%20Dwi%20Damar%20Tirta,%20saya%20ingin%20bertanya%20tentang%20layanan.','_blank')">
+                    onclick="window.open('https://wa.me/{{ config('seo.business.whatsapp_wa') }}?text=Halo%20Dwi%20Damar%20Tirta,%20saya%20ingin%20bertanya%20tentang%20layanan.','_blank')">
                     <span class="fab-label">WhatsApp</span>
                     <i class="iconbase ti tabler-brand-whatsapp" style="color:#25D366;" aria-hidden="true"></i>
                 </button>

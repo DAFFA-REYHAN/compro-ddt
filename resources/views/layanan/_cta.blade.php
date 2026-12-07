@@ -1,3 +1,4 @@
+@use('App\Support\Kontak')
 {{-- Blok ajakan kontak. Param opsional: $ctaTitle, $waText --}}
 @php
     $biz = config('seo.business');
@@ -18,8 +19,8 @@
                     href="https://wa.me/{{ $biz['whatsapp_wa'] }}?text={{ rawurlencode($waText) }}">
                     <i class="iconbase ti tabler-brand-whatsapp me-1"></i> WhatsApp {{ $biz['whatsapp'] }}
                 </a>
-                <a class="btn btn-outline-light btn-lg" href="tel:{{ $biz['phone'] }}">
-                    <i class="iconbase ti tabler-phone me-1"></i> (0778) 3582877
+                <a class="btn btn-outline-light btn-lg" href="tel:{{ Kontak::tel(Kontak::telepon()) }}">
+                    <i class="iconbase ti tabler-phone me-1"></i> {{ Kontak::telepon() }}
                 </a>
             </div>
         </div>

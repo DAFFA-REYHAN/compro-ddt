@@ -1,3 +1,4 @@
+@use('App\Support\Kontak')
 @extends('app')
 
 @section('title', 'Tanya Jawab Limbah B3 Batam: Biaya, Izin, Lokasi | PT Dwi Damar Tirta')
@@ -8,11 +9,11 @@
     $groups = [
         'Biaya & kontak' => [
             ['q' => 'Berapa biaya pengelolaan limbah B3 di Batam?',
-             'a' => 'Biaya dihitung per penawaran karena dipengaruhi jenis dan karakteristik limbah, volume atau tonase, jenis kemasan, frekuensi penjemputan, dan lokasi. Kirim informasi tersebut beserta foto limbah ke WhatsApp +62 811-6933-777, lalu kami kirim penawaran tertulis.'],
+             'a' => 'Biaya dihitung per penawaran karena dipengaruhi jenis dan karakteristik limbah, volume atau tonase, jenis kemasan, frekuensi penjemputan, dan lokasi. Kirim informasi tersebut beserta foto limbah ke WhatsApp ' . $biz['whatsapp'] . ', lalu kami kirim penawaran tertulis.'],
             ['q' => 'Berapa nomor WhatsApp PT Dwi Damar Tirta?',
-             'a' => 'WhatsApp +62 811-6933-777. Telepon kantor (0778) 3582877 dan 7355372. Email admin@dwidamartirta.co.id.'],
+             'a' => 'WhatsApp ' . $biz['whatsapp'] . '. Telepon kantor ' . Kontak::teleponLengkap(' dan ') . '. Email ' . implode(', ', Kontak::email()) . '.'],
             ['q' => 'Di mana lokasi kantor PT Dwi Damar Tirta?',
-             'a' => 'Kantor kami di Jl. Letjend Suprapto No.1, Kibing, Kecamatan Batu Aji, Kota Batam, Kepulauan Riau 29424. Gudang penyimpanan limbah B3 kami berada di Kawasan Pengelolaan Limbah Industri (KPLI) Kabil, Batam.'],
+             'a' => 'Kantor kami di ' . Kontak::alamat() . '. Gudang penyimpanan limbah B3 kami berada di Kawasan Pengelolaan Limbah Industri (KPLI) Kabil, Batam.'],
             ['q' => 'Jam berapa PT Dwi Damar Tirta buka?',
              'a' => 'Senin sampai Jumat pukul 08.00–17.00 WIB dan Sabtu pukul 08.00–12.00 WIB. Penjemputan di hari Minggu atau hari libur bisa diatur dengan penjadwalan khusus.'],
         ],

@@ -21,7 +21,7 @@
     <script src="{{ asset('assets/js/home.js') }}" defer></script>
 @endpush
 
-{{-- Popup pengumuman relokasi kantor (efektif 12 Des 2026) --}}
+{{-- Popup pengumuman (diatur dari admin: Website → Pengumuman Popup) --}}
 @push('scripts')
-    @include('partials.popup-relokasi')
+    @include('partials.popup-pengumuman')
 @endpush
