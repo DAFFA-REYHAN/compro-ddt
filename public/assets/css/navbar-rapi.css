@@ -1,0 +1,16 @@
+/* Navbar di laptop (992–1399px): teks menu tidak turun ke baris kedua.
+   Nama perusahaan disingkat "DDT" dan jarak menu dirapatkan. */
+.navbar-brand-custom span,
+.nav-links .nav-link-custom,
+.nav-links .btn-nav-cta { white-space: nowrap; }
+
+@media (min-width: 992px) and (max-width: 1399.98px) {
+    .navbar-brand-custom .d-md-inline { display: none !important; }
+    .navbar-brand-custom .d-md-none { display: inline !important; }
+    .nav-links { gap: .15rem; }
+    .nav-links .nav-link-custom { padding-left: .7rem; padding-right: .7rem; }
+    .nav-links .btn-nav-cta { padding: .65rem 1rem; }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .nav-links .nav-link-custom { padding-left: .55rem; padding-right: .55rem; }
+}

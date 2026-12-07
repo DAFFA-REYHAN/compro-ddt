@@ -53,6 +53,7 @@
     <link rel="stylesheet" href="{{ asset('/assets/template/vendor/css/pages/front-page.css') }}" />
     <link rel="stylesheet" href="{{ asset('/assets/css/app.css') }}" />
     <link rel="stylesheet" href="{{ asset('/assets/css/navbar.css') }}" />
+    <link rel="stylesheet" href="{{ asset('/assets/css/navbar-rapi.css') }}" />
 
 
 
