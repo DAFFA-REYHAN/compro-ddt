@@ -13,9 +13,9 @@
             <p class="section-desc">{{ __('home.grupDesc') }}</p>
         </div>
 
-        <div class="grup-slider" data-aos="fade-up" data-aos-delay="100"
+        <div class="grup-slider" data-aos="fade-up" data-aos-delay="100" data-label-slide="{{ __('home.grupSlide') }}"
             role="region" aria-roledescription="carousel" aria-label="{{ __('home.grupTitle') }}">
-            <button type="button" class="grup-slider__nav grup-slider__nav--prev" aria-label="Sebelumnya">
+            <button type="button" class="grup-slider__nav grup-slider__nav--prev" aria-label="{{ __('home.grupPrev') }}">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
             </button>
 
@@ -51,7 +51,7 @@
                 </div>
             </div>
 
-            <button type="button" class="grup-slider__nav grup-slider__nav--next" aria-label="Berikutnya">
+            <button type="button" class="grup-slider__nav grup-slider__nav--next" aria-label="{{ __('home.grupNext') }}">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
             </button>
 
@@ -83,7 +83,7 @@
         // Titik navigasi
         var dots = asli.map(function (_, i) {
             var d = document.createElement('button');
-            d.type = 'button'; d.className = 'grup-slider__dot'; d.setAttribute('aria-label', 'Slide ' + (i + 1));
+            d.type = 'button'; d.className = 'grup-slider__dot'; d.setAttribute('aria-label', (slider.dataset.labelSlide || 'Slide') + ' ' + (i + 1));
             d.addEventListener('click', function () { ke(n + i - Math.floor(perView / 2)); mulai(); });
             dotsWrap.appendChild(d);
             return d;

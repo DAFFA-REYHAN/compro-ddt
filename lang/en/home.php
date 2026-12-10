@@ -59,4 +59,7 @@ return [
     'grupBadge' => 'Our Group',
     'grupTitle' => 'Part of Our Group',
     'grupDesc'  => 'PT Dwi Damar Tirta operates alongside these companies within one group.',
+    'grupPrev'  => 'Previous',
+    'grupNext'  => 'Next',
+    'grupSlide' => 'Company',
 ];

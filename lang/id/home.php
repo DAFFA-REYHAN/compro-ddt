@@ -58,4 +58,7 @@ return [
     'grupBadge' => 'Grup Perusahaan',
     'grupTitle' => 'Bagian dari Grup Kami',
     'grupDesc'  => 'PT Dwi Damar Tirta bernaung bersama perusahaan-perusahaan berikut dalam satu grup.',
+    'grupPrev'  => 'Sebelumnya',
+    'grupNext'  => 'Berikutnya',
+    'grupSlide' => 'Perusahaan',
 ];
