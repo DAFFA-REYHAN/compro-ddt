@@ -784,10 +784,10 @@
     box-shadow: 0 18px 36px rgba(0, 61, 153, .11);
 }
 a.grup-kartu:hover { color: inherit; }
-.grup-kartu__logo { height: 96px; width: 100%; display: grid; place-items: center; margin-bottom: .85rem; }
+.grup-kartu__logo { height: 110px; width: 100%; display: grid; place-items: center; margin-bottom: .85rem; }
 .grup-kartu__logo img {
-    max-height: 96px;
-    max-width: 180px;
+    max-height: 110px;
+    max-width: 200px;
     object-fit: contain;
     filter: grayscale(100%);
     transition: filter .8s ease;
