@@ -54,4 +54,9 @@ return [
     'days1' => 'Monday - Friday',
     'days2' => 'Saturday',
     'btnOpenMaps' => 'Open Google Maps',
+
+    // Section grup perusahaan
+    'grupBadge' => 'Our Group',
+    'grupTitle' => 'Part of Our Group',
+    'grupDesc'  => 'PT Dwi Damar Tirta operates alongside these companies within one group.',
 ];

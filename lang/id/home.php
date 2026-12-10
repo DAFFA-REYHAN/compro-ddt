@@ -53,4 +53,9 @@ return [
     'days1' => 'Senin - Jumat',
     'days2' => 'Sabtu',
     'btnOpenMaps' => 'Buka di Google Maps',
+
+    // Section grup perusahaan
+    'grupBadge' => 'Grup Perusahaan',
+    'grupTitle' => 'Bagian dari Grup Kami',
+    'grupDesc'  => 'PT Dwi Damar Tirta bernaung bersama perusahaan-perusahaan berikut dalam satu grup.',
 ];

@@ -8,6 +8,7 @@
     @include('home._service')
     @include('home._about_us')
     @include('home._client')
+    @include('home._grup')
     @include('home._contact_us')
 @endsection
 
