@@ -808,6 +808,22 @@ a.grup-kartu:hover { color: inherit; }
 }
 .grup-kartu__nama { font-weight: 700; font-size: 1.05rem; color: #0f172a; line-height: 1.35; }
 .grup-kartu__bidang { font-size: .9rem; color: #64748b; }
+.grup-kartu__link {
+    display: inline-flex;
+    align-items: center;
+    gap: .3rem;
+    margin-top: .6rem;
+    padding: .35rem .85rem;
+    border-radius: 999px;
+    font-size: .82rem;
+    font-weight: 600;
+    color: #003d99;
+    background: rgba(0, 102, 255, .08);
+    transition: background .25s ease, color .25s ease;
+}
+.grup-kartu__link svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s ease; }
+a.grup-kartu:hover .grup-kartu__link { background: #003d99; color: #fff; }
+a.grup-kartu:hover .grup-kartu__link svg { transform: translate(2px, -2px); }
 
 .grup-slider__nav {
     position: absolute;

@@ -61,4 +61,5 @@ return [
     'grupPrev'  => 'Sebelumnya',
     'grupNext'  => 'Berikutnya',
     'grupSlide' => 'Perusahaan',
+    'grupKunjungi' => 'Kunjungi website',
 ];

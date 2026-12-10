@@ -45,6 +45,12 @@
                                 @if ($bidang)
                                     <div class="grup-kartu__bidang">{{ $bidang }}</div>
                                 @endif
+                                @if ($tag === 'a')
+                                    <span class="grup-kartu__link">
+                                        {{ __('home.grupKunjungi') }}
+                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                                    </span>
+                                @endif
                             </{{ $tag }}>
                         </div>
                     @endforeach
