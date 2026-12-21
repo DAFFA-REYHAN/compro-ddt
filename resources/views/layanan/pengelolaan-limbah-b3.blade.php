@@ -66,8 +66,8 @@
                     </div>
                 </div>
                 <div class="col-lg-5">
-                    <img src="{{ asset('assets/template/img/Hero/Hero1.webp') }}" width="640" height="480"
-                        alt="Armada pengangkutan limbah B3 PT Dwi Damar Tirta di Batam" fetchpriority="high">
+                    <img src="{{ \App\Support\Aset::url('assets/template/img/Hero/Hero1.webp') }}" width="640" height="360"
+                        alt="Gedung kantor dan gudang pengelolaan limbah B3 PT Dwi Damar Tirta di Batam" fetchpriority="high">
                 </div>
             </div>
         </div>
