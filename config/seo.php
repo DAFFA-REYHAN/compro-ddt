@@ -15,8 +15,8 @@ return [
     'business' => [
         'name'        => 'PT Dwi Damar Tirta',
         'alternate'   => ['DDT', 'Dwi Damar Tirta', 'PT DDT'],
-        'description' => 'Perusahaan pengumpul dan pengangkut limbah B3 berizin KLHK di Batam sejak 2009, termasuk jasa pembersihan tangki kapal (tank cleaning).',
-        'founded'     => '2009',
+        'description' => 'Perusahaan pengumpul dan pengangkut limbah B3 berizin KLHK di Batam sejak 2012, termasuk jasa pembersihan tangki kapal (tank cleaning).',
+        'founded'     => '2012',
         'phone'       => '+62-778-3582877',
         'whatsapp'    => '+62-811-6933-777',
         'whatsapp_wa' => '628116933777',

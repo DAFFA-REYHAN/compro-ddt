@@ -6,7 +6,7 @@ return [
     'badge' => 'About Us',
     'heading' => 'PT Dwi Damar Tirta',
 
-    'paragraph_1' => 'PT Dwi Damar Tirta is a professional hazardous and non-hazardous waste management company based in Batam, operating consistently since 2009.',
+    'paragraph_1' => 'PT Dwi Damar Tirta is a professional hazardous and non-hazardous waste management company based in Batam, operating consistently since 2012.',
     'paragraph_2' => 'We are dedicated to supporting industrial companies by providing safe, reliable, and compliant waste management services. This includes on-site collection, safe transportation with our licensed fleet, and complete environmental document processing.',
     'paragraph_3' => 'With an experienced team and facilities that meet government regulatory standards, we are committed to being a reliable long-term partner for your waste management needs.',
 

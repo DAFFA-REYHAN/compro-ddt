@@ -1,6 +1,6 @@
 @extends('app')
 
-@section('title', 'Pengelolaan Limbah B3 Batam | Berizin KLHK Sejak 2009 - PT Dwi Damar Tirta')
+@section('title', 'Pengelolaan Limbah B3 Batam | Berizin KLHK Sejak 2012 - PT Dwi Damar Tirta')
 @section('meta_description', 'Jasa pengelolaan limbah B3 di Batam: penjemputan, pengangkutan berizin, penyimpanan di gudang KPLI Kabil, hingga pengiriman ke pengolah berizin. Manifest lengkap. Hubungi via WhatsApp.')
 
 @php
@@ -45,7 +45,7 @@
             @include('layanan._breadcrumb', ['crumbs' => [['name' => 'Pengelolaan Limbah B3 Batam', 'path' => '/pengelolaan-limbah-b3-batam']]])
             <div class="row g-4 align-items-center">
                 <div class="col-lg-7">
-                    <h1>Pengelolaan Limbah B3 di Batam: Berizin, Terdokumentasi, Sejak 2009</h1>
+                    <h1>Pengelolaan Limbah B3 di Batam: Berizin, Terdokumentasi, Sejak 2012</h1>
                     <p class="lead text-body-secondary mt-3">
                         PT Dwi Damar Tirta (DDT) membantu pabrik, galangan kapal, dan perusahaan oil &amp; gas di Batam
                         menyerahkan limbah B3 secara legal: kami jemput di lokasi Anda, angkut dengan armada berizin,
@@ -133,7 +133,7 @@
                 <div class="col-sm-6 col-lg-3"><div class="lyn-card"><i class="iconbase ti tabler-file-certificate"></i><h3>Izin lengkap</h3><p>Persetujuan teknis &amp; SLO pengumpulan limbah B3 dari KLHK dan Pemprov Kepri, plus izin angkutan seluruh armada.</p></div></div>
                 <div class="col-sm-6 col-lg-3"><div class="lyn-card"><i class="iconbase ti tabler-building-warehouse"></i><h3>Kapasitas gudang besar</h3><p>Empat gudang penyimpanan di KPLI Kabil dengan total luas sekitar 4.300 m².</p></div></div>
                 <div class="col-sm-6 col-lg-3"><div class="lyn-card"><i class="iconbase ti tabler-truck"></i><h3>Armada sendiri</h3><p>Truk bak, wing box, crane, dan truk tangki 24 ton untuk limbah padat maupun cair.</p></div></div>
-                <div class="col-sm-6 col-lg-3"><div class="lyn-card"><i class="iconbase ti tabler-clock-hour-4"></i><h3>Berpengalaman sejak 2009</h3><p>Melayani industri manufaktur, galangan kapal, logistik, dan oil &amp; gas di Batam.</p></div></div>
+                <div class="col-sm-6 col-lg-3"><div class="lyn-card"><i class="iconbase ti tabler-clock-hour-4"></i><h3>Berpengalaman sejak 2012</h3><p>Melayani industri manufaktur, galangan kapal, logistik, dan oil &amp; gas di Batam.</p></div></div>
             </div>
         </div>
     </section>

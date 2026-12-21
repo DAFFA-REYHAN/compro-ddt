@@ -40,7 +40,7 @@ return [
 
     // About Us
     'badgeAbout' => 'Tentang Kami',
-    'aboutDescription1' => 'Kami adalah perusahaan pengangkutan, pengumpulan limbah B3, dan jasa pembersihan tangki yang berbasis di Batam dan telah melayani berbagai industri sejak 2009.',
+    'aboutDescription1' => 'Kami adalah perusahaan pengangkutan, pengumpulan limbah B3, dan jasa pembersihan tangki yang berbasis di Batam dan telah melayani berbagai industri sejak 2012.',
     'aboutDescription2' => 'Fokus kami sederhana: membantu perusahaan mengelola limbah secara aman, legal, dan praktis sehingga Anda bisa fokus pada operasional utama.',
 
     // Contact Us

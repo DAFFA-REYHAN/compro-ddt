@@ -41,7 +41,7 @@ return [
 
     // About Us
     'badgeAbout' => 'About Us',
-    'aboutDescription1' => 'Based in Batam, we specialize in hazardous waste transportation, collection, and tank cleaning services, operating since 2009.',
+    'aboutDescription1' => 'Based in Batam, we specialize in hazardous waste transportation, collection, and tank cleaning services, operating since 2012.',
     'aboutDescription2' => 'Our goal is straightforward: to help companies manage their waste safely and legally, allowing you to focus on your core business.',
 
     // Contact Us
