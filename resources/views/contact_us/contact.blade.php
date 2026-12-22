@@ -65,9 +65,14 @@
                         <div class="card h-100 border-0 shadow-sm bg-transparent">
                             <div class="card-body text-center py-3">
                                 <i class="iconbase ti tabler-brand-whatsapp text-success mb-2 fs-4"></i>
-                                <p class="small text-muted mb-0">
-                                    {!! nl2br(e(__('contact.card_whatsapp_short'))) !!}
-                                </p>
+                                <p class="small text-muted mb-0">WhatsApp</p>
+                                @foreach (\App\Support\Kontak::whatsapp() as $wa)
+                                    <a class="d-block small text-muted text-decoration-none text-nowrap" target="_blank" rel="noopener"
+                                        href="{{ \App\Support\Kontak::waLink($wa['nomor'], $wa['pesan'] ?? null) }}">
+                                        <span class="fw-semibold text-success">{{ $wa['nama'] }}</span>
+                                        {{ preg_replace('/^\+62\s?/', '0', $wa['nomor']) }}
+                                    </a>
+                                @endforeach
                             </div>
                         </div>
                     </div>

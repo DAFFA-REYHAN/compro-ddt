@@ -199,7 +199,11 @@
             border: none;
             cursor: pointer;
             white-space: nowrap;
+            text-decoration: none;
         }
+
+        a.fab-item:hover,
+        a.fab-item:focus { color: #111827; }
 
         .fab-item i {
             font-size: 1.3rem;
@@ -257,11 +261,14 @@
         <!-- Hubungi Kami -->
         <div class="fab-wrapper">
             <div class="fab-menu" id="fabMenu" role="menu" aria-label="Pilihan cara menghubungi PT Dwi Damar Tirta">
-                <button type="button" class="fab-item" role="menuitem" aria-label="Hubungi via WhatsApp"
-                    onclick="window.open('https://wa.me/{{ config('seo.business.whatsapp_wa') }}?text=Halo%20Dwi%20Damar%20Tirta,%20saya%20ingin%20bertanya%20tentang%20layanan.','_blank')">
-                    <span class="fab-label">WhatsApp</span>
-                    <i class="iconbase ti tabler-brand-whatsapp" style="color:#25D366;" aria-hidden="true"></i>
-                </button>
+                @foreach (\App\Support\Kontak::whatsapp() as $wa)
+                    <a class="fab-item" role="menuitem" target="_blank" rel="noopener"
+                        aria-label="Hubungi {{ $wa['nama'] }} via WhatsApp"
+                        href="{{ \App\Support\Kontak::waLink($wa['nomor'], $wa['pesan'] ?: 'Halo Dwi Damar Tirta, saya ingin bertanya tentang layanan.') }}">
+                        <span class="fab-label">WhatsApp {{ $wa['nama'] }}</span>
+                        <i class="iconbase ti tabler-brand-whatsapp" style="color:#25D366;" aria-hidden="true"></i>
+                    </a>
+                @endforeach
 
                 <button type="button" class="fab-item" role="menuitem" aria-label="Kirim email ke PT Dwi Damar Tirta"
                     onclick="window.location.href='mailto:info@dwidamartirta.co.id?subject=Permintaan%20Informasi%20Layanan'">

@@ -14,15 +14,15 @@ return [
 
     // Large cards (if you still use them)
     'card_address_title' => 'Office Location',
-    'card_address_text' => 'Jl. Letjend Suprapto No.1, Kibing, Batu Aji District, Batam City, Riau Islands 29424.',
+    'card_address_text' => 'Jalan Baru, Kabil, Nongsa District, Batam City, Riau Islands 29467.',
     'card_address_button' => 'View on Google Maps',
-    'card_address_maps_url' => 'https://maps.app.goo.gl/YLhTuDD5Hrnnr9km9',
+    'card_address_maps_url' => 'https://maps.app.goo.gl/GNR8urk5f5d7ta9u8',
 
     'card_hours_title' => 'Business Hours',
     'card_hours_text' => "Monday – Friday: 08.00 – 17.00 WIB\nSaturday: 08.00 – 12.00 WIB\nSunday & Public Holidays: Closed or by appointment.",
 
     'card_contact_title' => 'Direct Contact',
-    'card_contact_phone' => 'Phone: (0778) 3582877 / 7355372',
+    'card_contact_phone' => 'Phone: (0778) 2140021',
     'card_contact_whatsapp' => 'WhatsApp: +62 811-6933-777',
     'card_contact_email_main' => 'Email: daffa@dwidamartirta.co.id',
     'card_contact_email_alt' => 'Admin: admin@dwidamartirta.co.id',

@@ -17,17 +17,18 @@ class Kontak
     public static function bawaan(): array
     {
         return [
-            'alamat'       => 'Jl. Letjend Suprapto No.1, Kibing, Kec. Batu Aji, Kota Batam, Kepulauan Riau 29424',
+            'alamat'       => 'Jalan Baru, Kelurahan Kabil, Kecamatan Nongsa, Kota Batam, Provinsi Kepulauan Riau 29467',
             'alamat_en'    => null,
-            'jalan'        => 'Jl. Letjend Suprapto No.1, Kibing',
-            'kecamatan'    => 'Batu Aji',
-            'kode_pos'     => '29424',
-            'maps_url'     => 'https://maps.app.goo.gl/YLhTuDD5Hrnnr9km9',
-            'telepon'      => '(0778) 3582877',
+            'jalan'        => 'Jalan Baru, Kabil',
+            'kecamatan'    => 'Nongsa',
+            'kode_pos'     => '29467',
+            'maps_url'     => 'https://maps.app.goo.gl/GNR8urk5f5d7ta9u8',
+            'telepon'      => '(0778) 2140021',
             'telepon_lain' => null,
             'email'        => ['admin@dwidamartirta.co.id'],
             'whatsapp'     => [
                 ['nama' => 'Admin', 'keterangan' => 'Dwi Damar Tirta', 'nomor' => '+62 811-6933-777', 'pesan' => null],
+                ['nama' => 'Daffa', 'keterangan' => 'Dwi Damar Tirta', 'nomor' => '+62 858-8183-9674', 'pesan' => null],
             ],
         ];
     }
@@ -67,7 +68,7 @@ class Kontak
         return self::data()['telepon'];
     }
 
-    /** Telepon utama + nomor lain, mis. "(0778) 3582877, 7355372". */
+    /** Telepon utama + nomor lain (jika ada), dipisah koma. */
     public static function teleponLengkap(string $pemisah = ', '): string
     {
         return collect([self::telepon(), self::data()['telepon_lain']])->filter()->implode($pemisah);

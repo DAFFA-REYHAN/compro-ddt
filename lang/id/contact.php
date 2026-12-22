@@ -14,15 +14,15 @@ return [
 
     // Cards besar (di atas, jika masih dipakai)
     'card_address_title' => 'Alamat Kantor & Gudang',
-    'card_address_text' => 'Jl. Letjend Suprapto No.1, Kibing, Kec. Batu Aji, Kota Batam, Kepulauan Riau 29424.',
+    'card_address_text' => 'Jalan Baru, Kelurahan Kabil, Kecamatan Nongsa, Kota Batam, Provinsi Kepulauan Riau 29467.',
     'card_address_button' => 'Lihat di Google Maps',
-    'card_address_maps_url' => 'https://maps.app.goo.gl/YLhTuDD5Hrnnr9km9',
+    'card_address_maps_url' => 'https://maps.app.goo.gl/GNR8urk5f5d7ta9u8',
 
     'card_hours_title' => 'Jam Operasional',
     'card_hours_text' => "Senin – Jumat: 08.00 – 17.00 WIB\nSabtu: 08.00 – 12.00 WIB\nMinggu & hari libur: sesuai permintaan/penjadwalan khusus.",
 
     'card_contact_title' => 'Kontak',
-    'card_contact_phone' => 'Telepon: (0778) 3582877, 7355372',
+    'card_contact_phone' => 'Telepon: (0778) 2140021',
     'card_contact_whatsapp' => 'WhatsApp: +62 811-6933-777',
     'card_contact_email_main' => 'Email: daffa@dwidamartirta.co.id',
     'card_contact_email_alt' => 'Email: admin@dwidamartirta.co.id',
