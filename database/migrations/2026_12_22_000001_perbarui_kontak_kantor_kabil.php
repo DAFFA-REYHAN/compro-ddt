@@ -28,6 +28,8 @@ return new class extends Migration
             'kecamatan'    => 'Nongsa',
             'kode_pos'     => '29467',
             'maps_url'     => 'https://maps.app.goo.gl/GNR8urk5f5d7ta9u8',
+            'latitude'     => '1.0748580317235472',
+            'longitude'    => '104.1292457228056',
             'telepon'      => '(0778) 2140021',
             'telepon_lain' => null,
         ]);

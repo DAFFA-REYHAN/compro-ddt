@@ -37,6 +37,11 @@
             'postalCode' => $biz['postal_code'],
             'addressCountry' => $biz['country'],
         ],
+        'geo' => [
+            '@type' => 'GeoCoordinates',
+            'latitude' => $biz['latitude'],
+            'longitude' => $biz['longitude'],
+        ],
         'hasMap' => $biz['maps_url'],
         'areaServed' => array_map(fn($a) => ['@type' => 'City', 'name' => $a], $biz['area_served']),
         'openingHoursSpecification' => $hours,

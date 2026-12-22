@@ -121,6 +121,11 @@ class PengaturanKontak extends Page implements HasForms
                             Forms\Components\TextInput::make('jalan')->label(static::f('jalan'))->required()->maxLength(150),
                             Forms\Components\TextInput::make('kecamatan')->label(static::f('kecamatan'))->required()->maxLength(60),
                             Forms\Components\TextInput::make('kode_pos')->label(static::f('kode_pos'))->maxLength(10),
+                            Forms\Components\TextInput::make('latitude')->label(static::f('latitude'))
+                                ->helperText(__('admin.kontak.bantuan.koordinat'))
+                                ->required()->numeric()->minValue(-90)->maxValue(90),
+                            Forms\Components\TextInput::make('longitude')->label(static::f('longitude'))
+                                ->required()->numeric()->minValue(-180)->maxValue(180),
                         ]),
                 ])->columnSpan(['lg' => 1]),
             ]);

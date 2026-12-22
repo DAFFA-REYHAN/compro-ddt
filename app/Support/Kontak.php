@@ -23,6 +23,8 @@ class Kontak
             'kecamatan'    => 'Nongsa',
             'kode_pos'     => '29467',
             'maps_url'     => 'https://maps.app.goo.gl/GNR8urk5f5d7ta9u8',
+            'latitude'     => '1.0748580317235472',
+            'longitude'    => '104.1292457228056',
             'telepon'      => '(0778) 2140021',
             'telepon_lain' => null,
             'email'        => ['admin@dwidamartirta.co.id'],
@@ -61,6 +63,15 @@ class Kontak
     public static function mapsUrl(): string
     {
         return self::data()['maps_url'];
+    }
+
+    /** URL peta tertanam (iframe) dari koordinat kantor; tidak butuh API key. */
+    public static function mapsEmbedUrl(): string
+    {
+        $d = self::data();
+
+        return 'https://maps.google.com/maps?q=' . rawurlencode($d['latitude'] . ',' . $d['longitude'])
+            . '&z=17&hl=' . (app()->getLocale() === 'en' ? 'en' : 'id') . '&output=embed';
     }
 
     public static function telepon(): string
@@ -141,6 +152,8 @@ class Kontak
             'seo.business.district'    => $d['kecamatan'],
             'seo.business.postal_code' => $d['kode_pos'],
             'seo.business.maps_url'    => $d['maps_url'],
+            'seo.business.latitude'    => (float) $d['latitude'],
+            'seo.business.longitude'   => (float) $d['longitude'],
         ]);
 
         if ($wa) {

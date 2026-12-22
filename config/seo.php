@@ -28,6 +28,8 @@ return [
         'postal_code' => '29467',
         'country'     => 'ID',
         'maps_url'    => 'https://maps.app.goo.gl/GNR8urk5f5d7ta9u8',
+        'latitude'    => 1.0748580317235472,
+        'longitude'   => 104.1292457228056,
         'logo'        => '/assets/template/img/logo/logo dwi damar tirta.png',
         'image'       => '/assets/template/img/Hero/Hero1.webp',
         'instagram'   => 'https://www.instagram.com/dwidamartirta.id/',

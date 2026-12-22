@@ -186,11 +186,14 @@ return [
             'jalan'         => 'Street',
             'kecamatan'     => 'District',
             'kode_pos'      => 'Postal code',
+            'latitude'      => 'Latitude',
+            'longitude'     => 'Longitude',
         ],
         'bantuan' => [
             'alamat_en' => 'Used when the website is viewed in English. Leave empty to use the Indonesian address.',
             'whatsapp'  => 'The top number is the main WhatsApp (CTA buttons, request form, and SEO). Drag to reorder.',
             'seo'       => 'Used for Google structured data. Match the office address.',
+            'koordinat' => 'For the home page map & Google. In Google Maps: right-click the location, then click the coordinates to copy them.',
         ],
         'aksi' => [
             'simpan'       => 'Save',

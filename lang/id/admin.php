@@ -185,11 +185,14 @@ return [
             'jalan'         => 'Jalan',
             'kecamatan'     => 'Kecamatan',
             'kode_pos'      => 'Kode pos',
+            'latitude'      => 'Latitude',
+            'longitude'     => 'Longitude',
         ],
         'bantuan' => [
             'alamat_en' => 'Dipakai saat website dibuka dalam bahasa Inggris. Kosongkan untuk memakai alamat Indonesia.',
             'whatsapp'  => 'Nomor paling atas jadi WhatsApp utama (tombol CTA, form pengajuan, dan SEO). Seret untuk mengubah urutan.',
             'seo'       => 'Dipakai untuk data terstruktur di Google. Isi sesuai alamat kantor.',
+            'koordinat' => 'Untuk peta di beranda & Google. Di Google Maps: klik kanan titik lokasi, lalu klik angka koordinatnya untuk menyalin.',
         ],
         'aksi' => [
             'simpan'       => 'Simpan',
