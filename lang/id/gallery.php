@@ -46,4 +46,9 @@ return [
 
     // Modal
     'modal_close' => 'Tutup',
+
+    // Kategori lainnya & galeri kosong
+    'filter_lainnya' => 'Lainnya',
+    'card_lainnya_badge' => 'Lainnya',
+    'empty' => 'Belum ada foto di galeri.',
 ];

@@ -38,6 +38,16 @@ return [
             'report' => false,
         ],
 
+        // Folder public/ langsung (tanpa storage:link) untuk upload dari admin, mis. galeri.
+        'publik' => [
+            'driver' => 'local',
+            'root' => public_path(),
+            'url' => rtrim(env('APP_URL', 'http://localhost'), '/'),
+            'visibility' => 'public',
+            'throw' => false,
+            'report' => false,
+        ],
+
         'public' => [
             'driver' => 'local',
             'root' => storage_path('app/public'),

@@ -266,4 +266,46 @@ return [
             'nonaktif'  => 'Nonaktif',
         ],
     ],
+
+    'galeri' => [
+        'model'       => 'foto/video galeri',
+        'model_jamak' => 'galeri',
+        'navigasi'    => 'Galeri',
+        'foto'        => 'Foto',
+        'video'       => 'Video',
+        'seksi' => [
+            'media'      => 'Foto / video',
+            'keterangan' => 'Keterangan',
+            'tampil'     => 'Tampilan',
+        ],
+        'field' => [
+            'judul'        => 'Judul',
+            'judul_en'     => 'Judul (English)',
+            'deskripsi'    => 'Deskripsi',
+            'deskripsi_en' => 'Deskripsi (English)',
+            'lokasi'       => 'Lokasi',
+            'lokasi_en'    => 'Lokasi (English)',
+            'kategori'     => 'Kategori',
+            'tahun'        => 'Tahun',
+            'aktif'        => 'Tampil di website',
+            'jenis'        => 'Jenis',
+        ],
+        'kategori' => [
+            'pengangkutan' => 'Pengangkutan',
+            'bongkar'      => 'Bongkar Muat',
+            'penyimpanan'  => 'Penyimpanan & Label',
+            'pengiriman'   => 'Pengiriman Akhir',
+            'lainnya'      => 'Lainnya',
+        ],
+        'bantuan' => [
+            'file'   => 'JPG, PNG, WEBP, atau video MP4/WEBM. Maksimal 50 MB. Foto besar otomatis diperkecil ke 1920 px.',
+            'urutan' => 'Urutan di halaman galeri diatur dari daftar galeri: klik ikon urutkan, lalu seret baris ke atas/bawah.',
+        ],
+        'aksi' => [
+            'lihat'         => 'Lihat',
+            'lihat_halaman' => 'Lihat halaman galeri',
+            'aktifkan'      => 'Tampilkan',
+            'sembunyikan'   => 'Sembunyikan',
+        ],
+    ],
 ];

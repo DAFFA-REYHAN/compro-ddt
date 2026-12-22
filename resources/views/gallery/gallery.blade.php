@@ -4,6 +4,10 @@
 @section('meta_description', __('gallery.meta_description'))
 @section('meta_keywords', __('gallery.meta_keywords'))
 
+@php
+    $galeri = \App\Models\Galeri::tampil()->get();
+@endphp
+
 @push('styles')
     <style>
         .gallery-hero {
@@ -179,6 +183,11 @@
             color: #4f46e5;
         }
 
+        .badge-lainnya {
+            background: rgba(100, 116, 139, 0.1);
+            color: #475569;
+        }
+
         .gallery-modal-img {
             width: 100%;
             max-height: 70vh;
@@ -219,18 +228,13 @@
                 <button class="gallery-filter-btn active" data-filter="all">
                     <span class="dot"></span> {{ __('gallery.filter_all') }}
                 </button>
-                <button class="gallery-filter-btn" data-filter="pengangkutan">
-                    <span class="dot"></span> {{ __('gallery.filter_pengangkutan') }}
-                </button>
-                <button class="gallery-filter-btn" data-filter="bongkar">
-                    <span class="dot"></span> {{ __('gallery.filter_bongkar') }}
-                </button>
-                <button class="gallery-filter-btn" data-filter="penyimpanan">
-                    <span class="dot"></span> {{ __('gallery.filter_penyimpanan') }}
-                </button>
-                <button class="gallery-filter-btn" data-filter="pengiriman">
-                    <span class="dot"></span> {{ __('gallery.filter_pengiriman') }}
-                </button>
+                @foreach (\App\Models\Galeri::KATEGORI as $kat)
+                    @if ($galeri->contains('kategori', $kat))
+                        <button class="gallery-filter-btn" data-filter="{{ $kat }}">
+                            <span class="dot"></span> {{ __('gallery.filter_' . $kat) }}
+                        </button>
+                    @endif
+                @endforeach
             </div>
         </div>
     </section>
@@ -239,127 +243,46 @@
         <div class="container">
             <div class="row g-4">
 
-                {{-- 1. Pengangkutan --}}
-                <div class="col-12 col-md-6 col-lg-4 gallery-item" data-category="pengangkutan" data-type="image"
-                    data-title="{{ __('gallery.card_pengangkutan_title') }}"
-                    data-location="{{ __('gallery.location_pengangkutan') }}" data-date="2025"
-                    data-description="{{ __('gallery.card_pengangkutan_text') }}"
-                    data-src="{{ asset('assets/template/img/gallery/Pengangkutan-3.jpeg') }}">
-                    <article class="gallery-card">
-                        <div class="gallery-thumb-wrapper">
-                            <img src="{{ asset('assets/template/img/gallery/Pengangkutan-3.jpeg') }}"
-                                alt="{{ __('gallery.card_pengangkutan_title') }}" class="gallery-thumb">
-                        </div>
-                        <div class="p-3">
-                            <span class="badge-step badge-pengangkutan">
-                                <span class="dot"></span>
-                                {{ __('gallery.card_pengangkutan_badge') }}
-                            </span>
-                            <h3 class="gallery-title">
-                                {{ __('gallery.card_pengangkutan_title') }}
-                            </h3>
-                            <p class="mb-2 small text-muted">
-                                {{ __('gallery.card_pengangkutan_text') }}
-                            </p>
-                            <div class="gallery-meta">
-                                <span><i class="bi bi-geo-alt"></i> {{ __('gallery.location_pengangkutan') }}</span>
-                                <span><i class="bi bi-calendar-event"></i> 2025</span>
+                @forelse ($galeri as $g)
+                    @php $judul = $g->teks('judul'); $lokasi = $g->teks('lokasi'); $desk = $g->teks('deskripsi'); @endphp
+                    <div class="col-12 col-md-6 col-lg-4 gallery-item" data-category="{{ $g->kategori }}"
+                        data-type="{{ $g->isVideo() ? 'video' : 'image' }}"
+                        data-title="{{ $judul }}" data-location="{{ $lokasi }}" data-date="{{ $g->tahun }}"
+                        data-description="{{ $desk }}" data-src="{{ $g->url() }}">
+                        <article class="gallery-card">
+                            <div class="gallery-thumb-wrapper">
+                                @if ($g->isVideo())
+                                    <video class="gallery-thumb" controls preload="metadata">
+                                        <source src="{{ $g->url() }}">
+                                        Browser Anda tidak mendukung video tag.
+                                    </video>
+                                @else
+                                    <img src="{{ $g->url() }}" alt="{{ $judul }}" class="gallery-thumb" loading="lazy">
+                                @endif
                             </div>
-                        </div>
-                    </article>
-                </div>
-
-                {{-- 2. Bongkar muat --}}
-                <div class="col-12 col-md-6 col-lg-4 gallery-item" data-category="bongkar" data-type="image"
-                    data-title="{{ __('gallery.card_bongkar_title') }}"
-                    data-location="{{ __('gallery.location_bongkar') }}" data-date="2025"
-                    data-description="{{ __('gallery.card_bongkar_text') }}"
-                    data-src="{{ asset('assets/template/img/gallery/bongkar-muat.png') }}">
-                    <article class="gallery-card">
-                        <div class="gallery-thumb-wrapper">
-                            <img src="{{ asset('assets/template/img/gallery/bongkar-muat.png') }}"
-                                alt="{{ __('gallery.card_bongkar_title') }}" class="gallery-thumb">
-                        </div>
-                        <div class="p-3">
-                            <span class="badge-step badge-bongkar">
-                                <span class="dot"></span>
-                                {{ __('gallery.card_bongkar_badge') }}
-                            </span>
-                            <h3 class="gallery-title">
-                                {{ __('gallery.card_bongkar_title') }}
-                            </h3>
-                            <p class="mb-2 small text-muted">
-                                {{ __('gallery.card_bongkar_text') }}
-                            </p>
-                            <div class="gallery-meta">
-                                <span><i class="bi bi-geo-alt"></i> {{ __('gallery.location_bongkar') }}</span>
-                                <span><i class="bi bi-calendar-event"></i> 2025</span>
+                            <div class="p-3">
+                                <span class="badge-step badge-{{ $g->kategori }}">
+                                    <span class="dot"></span>
+                                    {{ __('gallery.card_' . $g->kategori . '_badge') }}
+                                </span>
+                                <h3 class="gallery-title">{{ $judul }}</h3>
+                                @if ($desk)
+                                    <p class="mb-2 small text-muted">{{ $desk }}</p>
+                                @endif
+                                <div class="gallery-meta">
+                                    @if ($lokasi)
+                                        <span><i class="bi bi-geo-alt"></i> {{ $lokasi }}</span>
+                                    @endif
+                                    @if ($g->tahun)
+                                        <span><i class="bi bi-calendar-event"></i> {{ $g->tahun }}</span>
+                                    @endif
+                                </div>
                             </div>
-                        </div>
-                    </article>
-                </div>
-
-                {{-- 3. Penyimpanan & label --}}
-                <div class="col-12 col-md-6 col-lg-4 gallery-item" data-category="penyimpanan" data-type="image"
-                    data-title="{{ __('gallery.card_penyimpanan_title') }}"
-                    data-location="{{ __('gallery.location_penyimpanan') }}" data-date="2025"
-                    data-description="{{ __('gallery.card_penyimpanan_text') }}"
-                    data-src="{{ asset('assets/template/img/gallery/penyimpanan-dan-labeling.png') }}">
-                    <article class="gallery-card">
-                        <div class="gallery-thumb-wrapper">
-                            <img src="{{ asset('assets/template/img/gallery/penyimpanan-dan-labeling.png') }}"
-                                alt="{{ __('gallery.card_penyimpanan_title') }}" class="gallery-thumb">
-                        </div>
-                        <div class="p-3">
-                            <span class="badge-step badge-penyimpanan">
-                                <span class="dot"></span>
-                                {{ __('gallery.card_penyimpanan_badge') }}
-                            </span>
-                            <h3 class="gallery-title">
-                                {{ __('gallery.card_penyimpanan_title') }}
-                            </h3>
-                            <p class="mb-2 small text-muted">
-                                {{ __('gallery.card_penyimpanan_text') }}
-                            </p>
-                            <div class="gallery-meta">
-                                <span><i class="bi bi-geo-alt"></i> {{ __('gallery.location_penyimpanan') }}</span>
-                                <span><i class="bi bi-calendar-event"></i> 2025</span>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-
-                {{-- 4. Pengiriman ke rekanan --}}
-                <div class="col-12 col-md-6 col-lg-4 gallery-item" data-category="pengiriman" data-type="video"
-                    data-title="{{ __('gallery.card_pengiriman_title') }}"
-                    data-location="{{ __('gallery.location_pengiriman') }}" data-date="2025"
-                    data-description="{{ __('gallery.card_pengiriman_text') }}"
-                    data-src="{{ asset('assets/template/img/gallery/pengiriman.mp4') }}">
-                    <article class="gallery-card">
-                        <div class="gallery-thumb-wrapper">
-                            <video class="gallery-thumb" controls preload="metadata">
-                                <source src="{{ asset('assets/template/img/gallery/pengiriman.mp4') }}" type="video/mp4">
-                                Browser Anda tidak mendukung video tag.
-                            </video>
-                        </div>
-                        <div class="p-3">
-                            <span class="badge-step badge-pengiriman">
-                                <span class="dot"></span>
-                                {{ __('gallery.card_pengiriman_badge') }}
-                            </span>
-                            <h3 class="gallery-title">
-                                {{ __('gallery.card_pengiriman_title') }}
-                            </h3>
-                            <p class="mb-2 small text-muted">
-                                {{ __('gallery.card_pengiriman_text') }}
-                            </p>
-                            <div class="gallery-meta">
-                                <span><i class="bi bi-geo-alt"></i> {{ __('gallery.location_pengiriman') }}</span>
-                                <span><i class="bi bi-calendar-event"></i> 2025</span>
-                            </div>
-                        </div>
-                    </article>
-                </div>
+                        </article>
+                    </div>
+                @empty
+                    <div class="col-12 text-center text-muted py-5">{{ __('gallery.empty') }}</div>
+                @endforelse
 
             </div>
         </div>
